@@ -1,0 +1,461 @@
+id,text,label,source
+1,BUS ME SEAT NAHI MILTI BACCHE KO dhanyavaad,transport,synthetic_template_noisy
+2,sir/madam GPS tracking app me bus nahi dikh rahi,transport,synthetic_template_noisy
+3,leave form kahan submit karna hai,attendance,synthetic_template_noisy
+4,sir/madam class 8 me seat available hai kya,admission,synthetic_template_noisy
+5,TEACHER HOMEWORK CHECK NAHI KARTE,complaint,synthetic_template_noisy
+6,my child bus stop change karna hai,transport,synthetic_template_noisy
+7,online  payment  failed  but  money  deducted  for  fees,fees,synthetic_template_noisy
+8,sir/madam bus route 18 late aa rahi hai roz dhanyavaad,transport,synthetic_template_noisy
+9,late fee charge kitna lagega urgent,fees,synthetic_template_noisy
+10,van wala aaj aaya hi nahi 🙏,transport,synthetic_template_noisy
+11,sir/madam lost and found me bag mila kya mera thank you,complaint,synthetic_template_noisy
+12,fees  kab  jama  karni  hai  last  date  batao,fees,synthetic_template_noisy
+13,attendance percentage kitna hai is term,complaint,synthetic_template_noisy
+14,installment me fees de sakte hain kya,fees,synthetic_template_noisy
+15,result me marks galat aaye hain recheck karo,exam,synthetic_template_noisy
+16,documents kya kya chahiye admission ke liye,admission,synthetic_template_noisy
+17,homework bahut zyada diya ja raha hai,complaint,synthetic_template_noisy
+18,online payment failed but money deducted for fees,fees,synthetic_template_noisy
+19,sir/madam washroom saaf nahi hai complaint hai,complaint,synthetic_template_noisy
+20,exam timetable kab aayega class 8 ka,exam,synthetic_template_noisy
+21,attendance galat mark hui hai present tha wo,attendance,synthetic_template_noisy
+22,attendance  galat  mark  hui  hai  present  tha  wo dhanyavaad,attendance,synthetic_template_noisy
+23,transfer certificate submit karna hai,admission,synthetic_template_noisy
+24,admit card download nahi ho raha,exam,synthetic_template_noisy
+25,leave form kahan submit karna hai thank you,attendance,synthetic_template_noisy
+26,my child bus stop change karna hai,transport,synthetic_template_noisy
+27,installment me fees de sakte hain kya,fees,synthetic_template_noisy
+28,GPS tracking app me bus nahi dikh rahi,transport,synthetic_template_noisy
+29,my fee receipt is not generated for October please reply asap!!!,fees,synthetic_template_noisy
+30,sir/madam GPS tracking app me bus nahi dikh rahi,transport,synthetic_template_noisy
+31,GPS tracking app me bus nahi dikh rahi,transport,synthetic_template_noisy
+32,INSTALLMENT ME FEES DE SAKTE HAIN KYA,fees,synthetic_template_noisy
+33,late fee charge kitna lagega,fees,synthetic_template_noisy
+34,sir/madam exam timetable kab aayega class 6 ka,attendance,synthetic_template_noisy
+35,sir/madam installment me fees de sakte hain kya,fees,synthetic_template_noisy
+36,my child missed the test retest hoga kya,exam,synthetic_template_noisy
+37,MY FEE RECEIPT IS NOT GENERATED FOR OCTOBER,fees,synthetic_template_noisy
+38,class 10 me seat available hai kya please reply asap!!!,admission,synthetic_template_noisy
+39,mera baccha kal absent tha leave approve karo thank you,attendance,synthetic_template_noisy
+40,classroom me fan kharab hai garmi bahut hai please reply asap!!! urgent,complaint,synthetic_template_noisy
+41,class 2 me seat available hai kya please reply asap!!!,admission,synthetic_template_noisy
+42,lost and found me bag mila kya mera thank you,complaint,synthetic_template_noisy
+43,I paid tuition fee but portal shows pending thank you,fees,synthetic_template_noisy
+44,school  bus  driver  phone  nahi  utha  raha,transport,synthetic_template_noisy
+45,WASHROOM SAAF NAHI HAI COMPLAINT HAI,complaint,synthetic_template_noisy
+46,transport fee alag se kyun liya gaya,transport,synthetic_template_noisy
+47,transport fee alag se kyun liya gaya,transport,synthetic_template_noisy
+48,school bus driver phone nahi utha raha,transport,synthetic_template_noisy
+49,sir/madam exam timetable kab aayega class 9 ka dhanyavaad,exam,synthetic_template_noisy
+50,age criteria for nursery admission,admission,synthetic_template_noisy
+51,sir/madam practical exam ki date batao,exam,synthetic_template_noisy
+52,SCHOOL BUS DRIVER PHONE NAHI UTHA RAHA 🙏,transport,synthetic_template_noisy
+53,fees  kab  jama  karni  hai  last  date  batao,fees,synthetic_template_noisy
+54,half day leave chahiye doctor appointment hai,attendance,synthetic_template_noisy
+55,my  child  missed  the  test  retest  hoga  kya,exam,synthetic_template_noisy
+56,SCHOOL FEES ME DISCOUNT MILEGA KYA SIBLING KE LIYE,fees,synthetic_template_noisy
+57,GPS tracking app me bus nahi dikh rahi,transport,synthetic_template_noisy
+58,half day leave chahiye doctor appointment hai thank you,attendance,synthetic_template_noisy
+59,transport fee alag se kyun liya gaya please reply asap!!!,complaint,synthetic_template_noisy
+60,sir/madam admit card download nahi ho raha,exam,synthetic_template_noisy
+61,MERA BACCHA KAL ABSENT THA LEAVE APPROVE KARO,attendance,synthetic_template_noisy
+62,sir/madam bus me seat nahi milti bacche ko,transport,synthetic_template_noisy
+63,my child missed the test retest hoga kya pls help,exam,synthetic_template_noisy
+64,attendance galat mark hui hai present tha wo,attendance,synthetic_template_noisy
+65,practical exam ki date batao please reply asap!!! 🙏,attendance,synthetic_template_noisy
+66,leave form kahan submit karna hai,attendance,synthetic_template_noisy
+67,my child missed the test retest hoga kya,exam,synthetic_template_noisy
+68,my child bus stop change karna hai please reply asap!!!,transport,synthetic_template_noisy
+69,MY FEE RECEIPT IS NOT GENERATED FOR JULY dhanyavaad,attendance,synthetic_template_noisy
+70,leave form kahan submit karna hai,attendance,synthetic_template_noisy
+71,late fee charge kitna lagega,fees,synthetic_template_noisy
+72,sir/madam exam centre change ho sakta hai kya,exam,synthetic_template_noisy
+73,practical exam ki date batao,exam,synthetic_template_noisy
+74,my fee receipt is not generated for October,fees,synthetic_template_noisy
+75,documents kya kya chahiye admission ke liye,admission,synthetic_template_noisy
+76,fee structure for class 12 please send please reply asap!!!,fees,synthetic_template_noisy
+77,admission form last date kya hai,admission,synthetic_template_noisy
+78,washroom saaf nahi hai complaint hai,complaint,synthetic_template_noisy
+79,attendance galat mark hui hai present tha wo pls help,attendance,synthetic_template_noisy
+80,sir/madam age criteria for nursery admission,admission,synthetic_template_noisy
+81,report card kab milega parents meeting me please reply asap!!! dhanyavaad,exam,synthetic_template_noisy
+82,I paid tuition fee but portal shows pending,fees,synthetic_template_noisy
+83,installment me fees de sakte hain kya please reply asap!!!,fees,synthetic_template_noisy
+84,transfer certificate submit karna hai,admission,synthetic_template_noisy
+85,sir/madam installment me fees de sakte hain kya,fees,synthetic_template_noisy
+86,sir/madam fee structure for class 2 please send,fees,synthetic_template_noisy
+87,medical leave application class 4 ke liye thank you,attendance,synthetic_template_noisy
+88,bina  inform  kiye  absent  mark  kar  diya,attendance,synthetic_template_noisy
+89,PICKUP TIME CHANGE HO GAYA KYA AAJ,transport,synthetic_template_noisy
+90,sir/madam age criteria for nursery admission,admission,synthetic_template_noisy
+91,age criteria for nursery admission,admission,synthetic_template_noisy
+92,documents kya kya chahiye admission ke liye,admission,synthetic_template_noisy
+93,attendance galat mark hui hai present tha wo please reply asap!!!,attendance,synthetic_template_noisy
+94,WAITING LIST ME NAAM KAB AAYEGA,admission,synthetic_template_noisy
+95,admit  card  download  nahi  ho  raha pls help,exam,synthetic_template_noisy
+96,attendance galat mark hui hai present tha wo,attendance,synthetic_template_noisy
+97,bus route 16 late aa rahi hai roz,transport,synthetic_template_noisy
+98,school bus driver phone nahi utha raha please reply asap!!! thank you,transport,synthetic_template_noisy
+99,sir/madam leave form kahan submit karna hai,attendance,synthetic_template_noisy
+100,BUS ROUTE 5 LATE AA RAHI HAI ROZ,transport,synthetic_template_noisy
+101,installment me fees de sakte hain kya,fees,synthetic_template_noisy
+102,sick leave ke liye medical certificate chahiye kya please reply asap!!!,attendance,synthetic_template_noisy
+103,bus me seat nahi milti bacche ko please reply asap!!!,fees,synthetic_template_noisy
+104,PRACTICAL EXAM KI DATE BATAO,exam,synthetic_template_noisy
+105,BUS ROUTE 16 LATE AA RAHI HAI ROZ,transport,synthetic_template_noisy
+106,age criteria for nursery admission,admission,synthetic_template_noisy
+107,mera baccha kal absent tha leave approve karo please reply asap!!!,attendance,synthetic_template_noisy
+108,bus route 9 late aa rahi hai roz please reply asap!!!,attendance,synthetic_template_noisy
+109,sir/madam syllabus for final exam please share 🙏,transport,synthetic_template_noisy
+110,sir/madam school fees me discount milega kya sibling ke liye dhanyavaad,fees,synthetic_template_noisy
+111,sir/madam mera baccha kal absent tha leave approve karo,attendance,synthetic_template_noisy
+112,VAN WALA AAJ AAYA HI NAHI urgent,exam,synthetic_template_noisy
+113,WAITING LIST ME NAAM KAB AAYEGA,admission,synthetic_template_noisy
+114,bina inform kiye absent mark kar diya please reply asap!!!,attendance,synthetic_template_noisy
+115,sir/madam attendance galat mark hui hai present tha wo,attendance,synthetic_template_noisy
+116,bus route 11 late aa rahi hai roz,transport,synthetic_template_noisy
+117,sir/madam report card kab milega parents meeting me thank you,fees,synthetic_template_noisy
+118,late fee charge kitna lagega,fees,synthetic_template_noisy
+119,installment me fees de sakte hain kya pls help,fees,synthetic_template_noisy
+120,MY FEE RECEIPT IS NOT GENERATED FOR NOVEMBER,fees,synthetic_template_noisy
+121,online payment failed but money deducted for fees,fees,synthetic_template_noisy
+122,my child bus stop change karna hai,transport,synthetic_template_noisy
+123,sir/madam medical leave application class 6 ke liye,attendance,synthetic_template_noisy
+124,documents kya kya chahiye admission ke liye,admission,synthetic_template_noisy
+125,SCHOOL BUS DRIVER PHONE NAHI UTHA RAHA 🙏,transport,synthetic_template_noisy
+126,senior  students  bullying  kar  rahe  hain,complaint,synthetic_template_noisy
+127,ADMISSION TEST KAB HOGA NAYE STUDENTS KA,admission,synthetic_template_noisy
+128,BUS ME SEAT NAHI MILTI BACCHE KO,transport,synthetic_template_noisy
+129,medical leave application class 7 ke liye please reply asap!!!,attendance,synthetic_template_noisy
+130,ATTENDANCE PERCENTAGE KITNA HAI IS TERM,attendance,synthetic_template_noisy
+131,bus  me  seat  nahi  milti  bacche  ko,transport,synthetic_template_noisy
+132,late fee charge kitna lagega please reply asap!!! pls help,fees,synthetic_template_noisy
+133,BINA INFORM KIYE ABSENT MARK KAR DIYA,attendance,synthetic_template_noisy
+134,sick leave ke liye medical certificate chahiye kya please reply asap!!!,attendance,synthetic_template_noisy
+135,school bus driver phone nahi utha raha please reply asap!!!,transport,synthetic_template_noisy
+136,online admission form submit nahi ho raha,admission,synthetic_template_noisy
+137,exam timetable kab aayega class 3 ka,exam,synthetic_template_noisy
+138,result me marks galat aaye hain recheck karo,exam,synthetic_template_noisy
+139,result me marks galat aaye hain recheck karo urgent,exam,synthetic_template_noisy
+140,practical exam ki date batao,exam,synthetic_template_noisy
+141,fees kab jama karni hai last date batao,fees,synthetic_template_noisy
+142,sir/madam my fee receipt is not generated for May,fees,synthetic_template_noisy
+143,homework bahut zyada diya ja raha hai please reply asap!!! dhanyavaad,complaint,synthetic_template_noisy
+144,admit card download nahi ho raha,exam,synthetic_template_noisy
+145,fee structure for class 8 please send please reply asap!!!,fees,synthetic_template_noisy
+146,syllabus for final exam please share,exam,synthetic_template_noisy
+147,BUS ROUTE 12 LATE AA RAHI HAI ROZ dhanyavaad,transport,synthetic_template_noisy
+148,van wala aaj aaya hi nahi 🙏,transport,synthetic_template_noisy
+149,sir/madam syllabus for final exam please share,exam,synthetic_template_noisy
+150,transport fee alag se kyun liya gaya,transport,synthetic_template_noisy
+151,teacher homework check nahi karte,complaint,synthetic_template_noisy
+152,leave form kahan submit karna hai,attendance,synthetic_template_noisy
+153,practical exam ki date batao,exam,synthetic_template_noisy
+154,sir/madam my child bus stop change karna hai,transport,synthetic_template_noisy
+155,WAITING LIST ME NAAM KAB AAYEGA pls help,attendance,synthetic_template_noisy
+156,fee structure for class 12 please send,transport,synthetic_template_noisy
+157,BUS ME SEAT NAHI MILTI BACCHE KO,transport,synthetic_template_noisy
+158,sir/madam exam timetable kab aayega class 6 ka,attendance,synthetic_template_noisy
+159,sir/madam result me marks galat aaye hain recheck karo urgent,exam,synthetic_template_noisy
+160,sick leave ke liye medical certificate chahiye kya,attendance,synthetic_template_noisy
+161,TEACHER HOMEWORK CHECK NAHI KARTE pls help,complaint,synthetic_template_noisy
+162,pickup time change ho gaya kya aaj,transport,synthetic_template_noisy
+163,fee structure for class 9 please send please reply asap!!! pls help,fees,synthetic_template_noisy
+164,school fees me discount milega kya sibling ke liye please reply asap!!!,fees,synthetic_template_noisy
+165,installment me fees de sakte hain kya,fees,synthetic_template_noisy
+166,sir/madam leave form kahan submit karna hai,attendance,synthetic_template_noisy
+167,EXAM TIMETABLE KAB AAYEGA CLASS 10 KA,exam,synthetic_template_noisy
+168,late  fee  charge  kitna  lagega,fees,synthetic_template_noisy
+169,sir/madam GPS tracking app me bus nahi dikh rahi pls help,fees,synthetic_template_noisy
+170,sir/madam result me marks galat aaye hain recheck karo,exam,synthetic_template_noisy
+171,VAN WALA AAJ AAYA HI NAHI urgent,exam,synthetic_template_noisy
+172,bus me seat nahi milti bacche ko,transport,synthetic_template_noisy
+173,half day leave chahiye doctor appointment hai,attendance,synthetic_template_noisy
+174,MY CHILD MISSED THE TEST RETEST HOGA KYA,exam,synthetic_template_noisy
+175,mera baccha kal absent tha leave approve karo thank you,attendance,synthetic_template_noisy
+176,bina  inform  kiye  absent  mark  kar  diya,attendance,synthetic_template_noisy
+177,lost  and  found  me  bag  mila  kya  mera,complaint,synthetic_template_noisy
+178,my fee receipt is not generated for July urgent,fees,synthetic_template_noisy
+179,admit card download nahi ho raha urgent,exam,synthetic_template_noisy
+180,exam  timetable  kab  aayega  class  6  ka,exam,synthetic_template_noisy
+181,van wala aaj aaya hi nahi please reply asap!!!,transport,synthetic_template_noisy
+182,PICKUP TIME CHANGE HO GAYA KYA AAJ,transport,synthetic_template_noisy
+183,my child bus stop change karna hai,transport,synthetic_template_noisy
+184,result me marks galat aaye hain recheck karo please reply asap!!! 🙏,exam,synthetic_template_noisy
+185,GPS tracking app me bus nahi dikh rahi,transport,synthetic_template_noisy
+186,PICKUP TIME CHANGE HO GAYA KYA AAJ,transport,synthetic_template_noisy
+187,waiting list me naam kab aayega,fees,synthetic_template_noisy
+188,sir/madam admit card download nahi ho raha,exam,synthetic_template_noisy
+189,result me marks galat aaye hain recheck karo please reply asap!!!,exam,synthetic_template_noisy
+190,sir/madam van wala aaj aaya hi nahi,transport,synthetic_template_noisy
+191,attendance galat mark hui hai present tha wo please reply asap!!!,attendance,synthetic_template_noisy
+192,half day leave chahiye doctor appointment hai dhanyavaad,attendance,synthetic_template_noisy
+193,fees kab jama karni hai last date batao please reply asap!!!,fees,synthetic_template_noisy
+194,canteen ka khana kharab tha kal dhanyavaad,complaint,synthetic_template_noisy
+195,PICKUP TIME CHANGE HO GAYA KYA AAJ,transport,synthetic_template_noisy
+196,sir/madam GPS tracking app me bus nahi dikh rahi,transport,synthetic_template_noisy
+197,sir/madam admit card download nahi ho raha,exam,synthetic_template_noisy
+198,MEDICAL LEAVE APPLICATION CLASS 5 KE LIYE,attendance,synthetic_template_noisy
+199,school fees me discount milega kya sibling ke liye please reply asap!!!,fees,synthetic_template_noisy
+200,my child bus stop change karna hai,transport,synthetic_template_noisy
+201,admission form last date kya hai please reply asap!!!,admission,synthetic_template_noisy
+202,late  fee  charge  kitna  lagega,fees,synthetic_template_noisy
+203,PICKUP TIME CHANGE HO GAYA KYA AAJ,transport,synthetic_template_noisy
+204,admission test kab hoga naye students ka,admission,synthetic_template_noisy
+205,FEE STRUCTURE FOR CLASS 3 PLEASE SEND,fees,synthetic_template_noisy
+206,admit card download nahi ho raha,exam,synthetic_template_noisy
+207,my child missed the test retest hoga kya,exam,synthetic_template_noisy
+208,medical leave application class 11 ke liye please reply asap!!!,attendance,synthetic_template_noisy
+209,GPS tracking app me bus nahi dikh rahi,complaint,synthetic_template_noisy
+210,I  paid  tuition  fee  but  portal  shows  pending,fees,synthetic_template_noisy
+211,sir/madam staff ka behaviour rude tha office me,complaint,synthetic_template_noisy
+212,van wala aaj aaya hi nahi please reply asap!!!,transport,synthetic_template_noisy
+213,practical exam ki date batao,exam,synthetic_template_noisy
+214,sir/madam lost and found me bag mila kya mera,complaint,synthetic_template_noisy
+215,sir/madam transport fee alag se kyun liya gaya thank you,transport,synthetic_template_noisy
+216,waiting list me naam kab aayega,admission,synthetic_template_noisy
+217,report card kab milega parents meeting me urgent,exam,synthetic_template_noisy
+218,age criteria for nursery admission,admission,synthetic_template_noisy
+219,my child missed the test retest hoga kya,exam,synthetic_template_noisy
+220,ATTENDANCE GALAT MARK HUI HAI PRESENT THA WO pls help,attendance,synthetic_template_noisy
+221,admit  card  download  nahi  ho  raha thank you,exam,synthetic_template_noisy
+222,bus me seat nahi milti bacche ko,transport,synthetic_template_noisy
+223,bus me seat nahi milti bacche ko,complaint,synthetic_template_noisy
+224,admit card download nahi ho raha dhanyavaad,exam,synthetic_template_noisy
+225,INSTALLMENT ME FEES DE SAKTE HAIN KYA urgent,fees,synthetic_template_noisy
+226,medical  leave  application  class  8  ke  liye,attendance,synthetic_template_noisy
+227,sir/madam bina inform kiye absent mark kar diya,attendance,synthetic_template_noisy
+228,bus route 11 late aa rahi hai roz pls help,transport,synthetic_template_noisy
+229,class  5  me  seat  available  hai  kya,admission,synthetic_template_noisy
+230,sir/madam canteen ka khana kharab tha kal,complaint,synthetic_template_noisy
+231,sir/madam pickup time change ho gaya kya aaj,transport,synthetic_template_noisy
+232,late  fee  charge  kitna  lagega,fees,synthetic_template_noisy
+233,attendance percentage kitna hai is term,attendance,synthetic_template_noisy
+234,sir/madam practical exam ki date batao,exam,synthetic_template_noisy
+235,practical exam ki date batao please reply asap!!!,exam,synthetic_template_noisy
+236,online payment failed but money deducted for fees,fees,synthetic_template_noisy
+237,SCHOOL FEES ME DISCOUNT MILEGA KYA SIBLING KE LIYE,fees,synthetic_template_noisy
+238,lost and found me bag mila kya mera please reply asap!!! thank you,complaint,synthetic_template_noisy
+239,I paid tuition fee but portal shows pending thank you,fees,synthetic_template_noisy
+240,admission form last date kya hai,admission,synthetic_template_noisy
+241,sir/madam installment me fees de sakte hain kya,fees,synthetic_template_noisy
+242,fees kab jama karni hai last date batao please reply asap!!!,fees,synthetic_template_noisy
+243,leave  form  kahan  submit  karna  hai,attendance,synthetic_template_noisy
+244,pickup time change ho gaya kya aaj please reply asap!!! dhanyavaad,transport,synthetic_template_noisy
+245,online admission form submit nahi ho raha,admission,synthetic_template_noisy
+246,online payment failed but money deducted for fees,fees,synthetic_template_noisy
+247,sir/madam online payment failed but money deducted for fees,fees,synthetic_template_noisy
+248,half  day  leave  chahiye  doctor  appointment  hai,attendance,synthetic_template_noisy
+249,fees kab jama karni hai last date batao urgent,fees,synthetic_template_noisy
+250,medical leave application class 12 ke liye,attendance,synthetic_template_noisy
+251,canteen  ka  khana  kharab  tha  kal,complaint,synthetic_template_noisy
+252,bina inform kiye absent mark kar diya please reply asap!!! pls help,attendance,synthetic_template_noisy
+253,sir/madam online admission form submit nahi ho raha,admission,synthetic_template_noisy
+254,I paid tuition fee but portal shows pending thank you,fees,synthetic_template_noisy
+255,installment me fees de sakte hain kya,exam,synthetic_template_noisy
+256,FEE STRUCTURE FOR CLASS 1 PLEASE SEND,transport,synthetic_template_noisy
+257,online payment failed but money deducted for fees,fees,synthetic_template_noisy
+258,MEDICAL LEAVE APPLICATION CLASS 2 KE LIYE,attendance,synthetic_template_noisy
+259,attendance galat mark hui hai present tha wo,attendance,synthetic_template_noisy
+260,CLASS 10 ME SEAT AVAILABLE HAI KYA,admission,synthetic_template_noisy
+261,attendance percentage kitna hai is term,attendance,synthetic_template_noisy
+262,homework bahut zyada diya ja raha hai please reply asap!!! thank you,complaint,synthetic_template_noisy
+263,sir/madam attendance percentage kitna hai is term,attendance,synthetic_template_noisy
+264,fee structure for class 10 please send,fees,synthetic_template_noisy
+265,admission form last date kya hai,admission,synthetic_template_noisy
+266,VAN WALA AAJ AAYA HI NAHI 🙏,transport,synthetic_template_noisy
+267,canteen ka khana kharab tha kal please reply asap!!!,complaint,synthetic_template_noisy
+268,result me marks galat aaye hain recheck karo urgent,exam,synthetic_template_noisy
+269,online payment failed but money deducted for fees,fees,synthetic_template_noisy
+270,staff ka behaviour rude tha office me please reply asap!!!,complaint,synthetic_template_noisy
+271,my  fee  receipt  is  not  generated  for  June,fees,synthetic_template_noisy
+272,transfer  certificate  submit  karna  hai,admission,synthetic_template_noisy
+273,fees kab jama karni hai last date batao,fees,synthetic_template_noisy
+274,transport fee alag se kyun liya gaya,transport,synthetic_template_noisy
+275,van  wala  aaj  aaya  hi  nahi,transport,synthetic_template_noisy
+276,staff ka behaviour rude tha office me,complaint,synthetic_template_noisy
+277,my child bus stop change karna hai,transport,synthetic_template_noisy
+278,practical exam ki date batao,exam,synthetic_template_noisy
+279,my fee receipt is not generated for June,fees,synthetic_template_noisy
+280,online payment failed but money deducted for fees please reply asap!!!,transport,synthetic_template_noisy
+281,bina inform kiye absent mark kar diya,attendance,synthetic_template_noisy
+282,syllabus for final exam please share urgent,exam,synthetic_template_noisy
+283,sir/madam online admission form submit nahi ho raha,admission,synthetic_template_noisy
+284,admission test kab hoga naye students ka please reply asap!!!,admission,synthetic_template_noisy
+285,installment  me  fees  de  sakte  hain  kya,fees,synthetic_template_noisy
+286,school fees me discount milega kya sibling ke liye,fees,synthetic_template_noisy
+287,fee  structure  for  class  4  please  send,fees,synthetic_template_noisy
+288,sir/madam my fee receipt is not generated for June,fees,synthetic_template_noisy
+289,teacher homework check nahi karte,complaint,synthetic_template_noisy
+290,I paid tuition fee but portal shows pending,fees,synthetic_template_noisy
+291,sir/madam school bus driver phone nahi utha raha,transport,synthetic_template_noisy
+292,online  payment  failed  but  money  deducted  for  fees,fees,synthetic_template_noisy
+293,my child missed the test retest hoga kya,exam,synthetic_template_noisy
+294,sir/madam attendance galat mark hui hai present tha wo,attendance,synthetic_template_noisy
+295,ONLINE PAYMENT FAILED BUT MONEY DEDUCTED FOR FEES,fees,synthetic_template_noisy
+296,WAITING LIST ME NAAM KAB AAYEGA,admission,synthetic_template_noisy
+297,sir/madam my fee receipt is not generated for August,fees,synthetic_template_noisy
+298,leave form kahan submit karna hai,attendance,synthetic_template_noisy
+299,sir/madam van wala aaj aaya hi nahi,transport,synthetic_template_noisy
+300,transport fee alag se kyun liya gaya,transport,synthetic_template_noisy
+301,LEAVE FORM KAHAN SUBMIT KARNA HAI,attendance,synthetic_template_noisy
+302,late fee charge kitna lagega,fees,synthetic_template_noisy
+303,fees kab jama karni hai last date batao please reply asap!!!,fees,synthetic_template_noisy
+304,transport  fee  alag  se  kyun  liya  gaya,transport,synthetic_template_noisy
+305,sir/madam bus route 4 late aa rahi hai roz,transport,synthetic_template_noisy
+306,HALF DAY LEAVE CHAHIYE DOCTOR APPOINTMENT HAI,attendance,synthetic_template_noisy
+307,documents kya kya chahiye admission ke liye,admission,synthetic_template_noisy
+308,exam centre change ho sakta hai kya,exam,synthetic_template_noisy
+309,mera baccha kal absent tha leave approve karo,attendance,synthetic_template_noisy
+310,my fee receipt is not generated for May,fees,synthetic_template_noisy
+311,online  admission  form  submit  nahi  ho  raha,admission,synthetic_template_noisy
+312,fees  kab  jama  karni  hai  last  date  batao,fees,synthetic_template_noisy
+313,MERA BACCHA KAL ABSENT THA LEAVE APPROVE KARO 🙏,attendance,synthetic_template_noisy
+314,I paid tuition fee but portal shows pending,fees,synthetic_template_noisy
+315,fee structure for class 12 please send,fees,synthetic_template_noisy
+316,online admission form submit nahi ho raha,admission,synthetic_template_noisy
+317,fees kab jama karni hai last date batao,fees,synthetic_template_noisy
+318,washroom  saaf  nahi  hai  complaint  hai,complaint,synthetic_template_noisy
+319,school  bus  driver  phone  nahi  utha  raha,transport,synthetic_template_noisy
+320,leave form kahan submit karna hai pls help,attendance,synthetic_template_noisy
+321,sir/madam my fee receipt is not generated for June,fees,synthetic_template_noisy
+322,fees kab jama karni hai last date batao thank you,fees,synthetic_template_noisy
+323,washroom  saaf  nahi  hai  complaint  hai,complaint,synthetic_template_noisy
+324,online payment failed but money deducted for fees,fees,synthetic_template_noisy
+325,admit card download nahi ho raha urgent,exam,synthetic_template_noisy
+326,VAN WALA AAJ AAYA HI NAHI 🙏,transport,synthetic_template_noisy
+327,exam timetable kab aayega class 1 ka,exam,synthetic_template_noisy
+328,bus me seat nahi milti bacche ko,transport,synthetic_template_noisy
+329,van wala aaj aaya hi nahi please reply asap!!!,transport,synthetic_template_noisy
+330,teacher homework check nahi karte,complaint,synthetic_template_noisy
+331,sir/madam fees kab jama karni hai last date batao,fees,synthetic_template_noisy
+332,class 9 me seat available hai kya please reply asap!!!,admission,synthetic_template_noisy
+333,my child missed the test retest hoga kya,exam,synthetic_template_noisy
+334,exam timetable kab aayega class 10 ka please reply asap!!!,exam,synthetic_template_noisy
+335,school fees me discount milega kya sibling ke liye pls help,fees,synthetic_template_noisy
+336,INSTALLMENT ME FEES DE SAKTE HAIN KYA,fees,synthetic_template_noisy
+337,sir/madam I paid tuition fee but portal shows pending,admission,synthetic_template_noisy
+338,sir/madam fee structure for class 8 please send,fees,synthetic_template_noisy
+339,sir/madam pickup time change ho gaya kya aaj,exam,synthetic_template_noisy
+340,GPS  tracking  app  me  bus  nahi  dikh  rahi,transport,synthetic_template_noisy
+341,transport fee alag se kyun liya gaya please reply asap!!! urgent,admission,synthetic_template_noisy
+342,online admission form submit nahi ho raha urgent,admission,synthetic_template_noisy
+343,school  bus  driver  phone  nahi  utha  raha,transport,synthetic_template_noisy
+344,report card kab milega parents meeting me urgent,exam,synthetic_template_noisy
+345,sir/madam leave form kahan submit karna hai 🙏,attendance,synthetic_template_noisy
+346,transport  fee  alag  se  kyun  liya  gaya,transport,synthetic_template_noisy
+347,medical leave application class 3 ke liye,attendance,synthetic_template_noisy
+348,leave form kahan submit karna hai,attendance,synthetic_template_noisy
+349,exam timetable kab aayega class 12 ka pls help,exam,synthetic_template_noisy
+350,half day leave chahiye doctor appointment hai dhanyavaad,attendance,synthetic_template_noisy
+351,sir/madam late fee charge kitna lagega,fees,synthetic_template_noisy
+352,half day leave chahiye doctor appointment hai please reply asap!!! dhanyavaad,attendance,synthetic_template_noisy
+353,I  paid  tuition  fee  but  portal  shows  pending,fees,synthetic_template_noisy
+354,my  child  missed  the  test  retest  hoga  kya,exam,synthetic_template_noisy
+355,my  fee  receipt  is  not  generated  for  October,fees,synthetic_template_noisy
+356,sir/madam van wala aaj aaya hi nahi,transport,synthetic_template_noisy
+357,ADMISSION FORM LAST DATE KYA HAI,admission,synthetic_template_noisy
+358,online  payment  failed  but  money  deducted  for  fees thank you,fees,synthetic_template_noisy
+359,bus  me  seat  nahi  milti  bacche  ko,transport,synthetic_template_noisy
+360,leave form kahan submit karna hai,attendance,synthetic_template_noisy
+361,staff ka behaviour rude tha office me please reply asap!!!,complaint,synthetic_template_noisy
+362,exam  timetable  kab  aayega  class  2  ka,exam,synthetic_template_noisy
+363,sir/madam late fee charge kitna lagega,fees,synthetic_template_noisy
+364,transport fee alag se kyun liya gaya please reply asap!!! pls help,transport,synthetic_template_noisy
+365,late  fee  charge  kitna  lagega,fees,synthetic_template_noisy
+366,bus route 14 late aa rahi hai roz,transport,synthetic_template_noisy
+367,fees kab jama karni hai last date batao thank you,complaint,synthetic_template_noisy
+368,pickup  time  change  ho  gaya  kya  aaj pls help,transport,synthetic_template_noisy
+369,sir/madam late fee charge kitna lagega thank you,fees,synthetic_template_noisy
+370,late fee charge kitna lagega,fees,synthetic_template_noisy
+371,classroom me fan kharab hai garmi bahut hai please reply asap!!! urgent,complaint,synthetic_template_noisy
+372,TRANSPORT FEE ALAG SE KYUN LIYA GAYA,transport,synthetic_template_noisy
+373,MY CHILD MISSED THE TEST RETEST HOGA KYA urgent,exam,synthetic_template_noisy
+374,I paid tuition fee but portal shows pending,fees,synthetic_template_noisy
+375,CLASS 2 ME SEAT AVAILABLE HAI KYA,transport,synthetic_template_noisy
+376,GPS tracking app me bus nahi dikh rahi,transport,synthetic_template_noisy
+377,installment me fees de sakte hain kya dhanyavaad,fees,synthetic_template_noisy
+378,attendance percentage kitna hai is term,attendance,synthetic_template_noisy
+379,online payment failed but money deducted for fees please reply asap!!!,fees,synthetic_template_noisy
+380,practical exam ki date batao please reply asap!!! 🙏,attendance,synthetic_template_noisy
+381,transfer  certificate  submit  karna  hai,admission,synthetic_template_noisy
+382,half day leave chahiye doctor appointment hai please reply asap!!! pls help,attendance,synthetic_template_noisy
+383,I paid tuition fee but portal shows pending please reply asap!!!,fees,synthetic_template_noisy
+384,sir/madam report card kab milega parents meeting me,exam,synthetic_template_noisy
+385,medical leave application class 10 ke liye,attendance,synthetic_template_noisy
+386,class 1 me seat available hai kya dhanyavaad,admission,synthetic_template_noisy
+387,sir/madam age criteria for nursery admission,admission,synthetic_template_noisy
+388,staff ka behaviour rude tha office me,complaint,synthetic_template_noisy
+389,BUS ROUTE 11 LATE AA RAHI HAI ROZ,transport,synthetic_template_noisy
+390,my fee receipt is not generated for November,fees,synthetic_template_noisy
+391,PICKUP TIME CHANGE HO GAYA KYA AAJ,transport,synthetic_template_noisy
+392,admit card download nahi ho raha thank you,exam,synthetic_template_noisy
+393,my fee receipt is not generated for May,fees,synthetic_template_noisy
+394,medical  leave  application  class  11  ke  liye 🙏,attendance,synthetic_template_noisy
+395,bus  me  seat  nahi  milti  bacche  ko,transport,synthetic_template_noisy
+396,attendance galat mark hui hai present tha wo,admission,synthetic_template_noisy
+397,attendance galat mark hui hai present tha wo,attendance,synthetic_template_noisy
+398,pickup time change ho gaya kya aaj,transport,synthetic_template_noisy
+399,late  fee  charge  kitna  lagega,fees,synthetic_template_noisy
+400,online  payment  failed  but  money  deducted  for  fees,fees,synthetic_template_noisy
+401,sick leave ke liye medical certificate chahiye kya please reply asap!!!,attendance,synthetic_template_noisy
+402,sir/madam report card kab milega parents meeting me,exam,synthetic_template_noisy
+403,bina inform kiye absent mark kar diya,attendance,synthetic_template_noisy
+404,teacher homework check nahi karte,complaint,synthetic_template_noisy
+405,van wala aaj aaya hi nahi,transport,synthetic_template_noisy
+406,syllabus  for  final  exam  please  share,exam,synthetic_template_noisy
+407,sir/madam sick leave ke liye medical certificate chahiye kya,attendance,synthetic_template_noisy
+408,report card kab milega parents meeting me urgent,exam,synthetic_template_noisy
+409,teacher homework check nahi karte pls help,complaint,synthetic_template_noisy
+410,van wala aaj aaya hi nahi please reply asap!!!,transport,synthetic_template_noisy
+411,sir/madam installment me fees de sakte hain kya,fees,synthetic_template_noisy
+412,online payment failed but money deducted for fees,fees,synthetic_template_noisy
+413,my fee receipt is not generated for April,fees,synthetic_template_noisy
+414,transfer  certificate  submit  karna  hai,admission,synthetic_template_noisy
+415,fee structure for class 1 please send dhanyavaad,fees,synthetic_template_noisy
+416,sir/madam class 3 me seat available hai kya pls help,exam,synthetic_template_noisy
+417,sir/madam school bus driver phone nahi utha raha,transport,synthetic_template_noisy
+418,bus route 11 late aa rahi hai roz,transport,synthetic_template_noisy
+419,transport fee alag se kyun liya gaya,transport,synthetic_template_noisy
+420,homework bahut zyada diya ja raha hai please reply asap!!! thank you,complaint,synthetic_template_noisy
+421,GPS TRACKING APP ME BUS NAHI DIKH RAHI,transport,synthetic_template_noisy
+422,documents kya kya chahiye admission ke liye,admission,synthetic_template_noisy
+423,ADMISSION FORM LAST DATE KYA HAI 🙏,admission,synthetic_template_noisy
+424,my fee receipt is not generated for October,fees,synthetic_template_noisy
+425,LEAVE FORM KAHAN SUBMIT KARNA HAI dhanyavaad,attendance,synthetic_template_noisy
+426,SCHOOL FEES ME DISCOUNT MILEGA KYA SIBLING KE LIYE pls help,fees,synthetic_template_noisy
+427,sir/madam fees kab jama karni hai last date batao,fees,synthetic_template_noisy
+428,report card kab milega parents meeting me please reply asap!!!,exam,synthetic_template_noisy
+429,transport fee alag se kyun liya gaya please reply asap!!! pls help,transport,synthetic_template_noisy
+430,my fee receipt is not generated for October,fees,synthetic_template_noisy
+431,bus route 11 late aa rahi hai roz,transport,synthetic_template_noisy
+432,MY FEE RECEIPT IS NOT GENERATED FOR SEPTEMBER,fees,synthetic_template_noisy
+433,admit card download nahi ho raha dhanyavaad,exam,synthetic_template_noisy
+434,sir/madam school fees me discount milega kya sibling ke liye,fees,synthetic_template_noisy
+435,half day leave chahiye doctor appointment hai urgent,attendance,synthetic_template_noisy
+436,my fee receipt is not generated for October,fees,synthetic_template_noisy
+437,late fee charge kitna lagega please reply asap!!!,fees,synthetic_template_noisy
+438,leave form kahan submit karna hai pls help,attendance,synthetic_template_noisy
+439,half day leave chahiye doctor appointment hai dhanyavaad,attendance,synthetic_template_noisy
+440,bus route 12 late aa rahi hai roz thank you,transport,synthetic_template_noisy
+441,admission form last date kya hai dhanyavaad,admission,synthetic_template_noisy
+442,lost and found me bag mila kya mera please reply asap!!!,complaint,synthetic_template_noisy
+443,attendance galat mark hui hai present tha wo,attendance,synthetic_template_noisy
+444,sir/madam online payment failed but money deducted for fees,fees,synthetic_template_noisy
+445,online admission form submit nahi ho raha,admission,synthetic_template_noisy
+446,bina  inform  kiye  absent  mark  kar  diya,admission,synthetic_template_noisy
+447,sir/madam I paid tuition fee but portal shows pending,fees,synthetic_template_noisy
+448,result me marks galat aaye hain recheck karo please reply asap!!! 🙏,exam,synthetic_template_noisy
+449,my child missed the test retest hoga kya,exam,synthetic_template_noisy
+450,transfer  certificate  submit  karna  hai,admission,synthetic_template_noisy
+451,bus  me  seat  nahi  milti  bacche  ko,transport,synthetic_template_noisy
+452,sir/madam transfer certificate submit karna hai,admission,synthetic_template_noisy
+453,sir/madam leave form kahan submit karna hai thank you,attendance,synthetic_template_noisy
+454,medical leave application class 8 ke liye pls help,fees,synthetic_template_noisy
+455,admit  card  download  nahi  ho  raha urgent,exam,synthetic_template_noisy
+456,I paid tuition fee but portal shows pending,fees,synthetic_template_noisy
+457,attendance  percentage  kitna  hai  is  term,attendance,synthetic_template_noisy
+458,practical exam ki date batao,exam,synthetic_template_noisy
+459,SICK LEAVE KE LIYE MEDICAL CERTIFICATE CHAHIYE KYA,attendance,synthetic_template_noisy
+460,sir/madam my fee receipt is not generated for May,fees,synthetic_template_noisy

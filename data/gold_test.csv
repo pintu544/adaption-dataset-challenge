@@ -1,0 +1,151 @@
+id,text,label,source
+1,paisa jama karne ki aakhri tareekh kya hai,fees,synthetic_gold_paraphrase_heldout
+2,meri payment receipt abhi tak nahi mili,fees,synthetic_gold_paraphrase_heldout
+3,bhai behen dono padhte hain kuch chhoot milegi,fees,synthetic_gold_paraphrase_heldout
+4,bank se paise kat gaye par school ko nahi mile,fees,synthetic_gold_paraphrase_heldout
+5,paisa jama karne ki aakhri tareekh kya hai,fees,synthetic_gold_paraphrase_heldout
+6,meri payment receipt abhi tak nahi mili,fees,synthetic_gold_paraphrase_heldout
+7,bhai behen dono padhte hain kuch chhoot milegi,fees,synthetic_gold_paraphrase_heldout
+8,bank se paise kat gaye par school ko nahi mile,fees,synthetic_gold_paraphrase_heldout
+9,paisa jama karne ki aakhri tareekh kya hai,fees,synthetic_gold_paraphrase_heldout
+10,meri payment receipt abhi tak nahi mili,fees,synthetic_gold_paraphrase_heldout
+11,bhai behen dono padhte hain kuch chhoot milegi,fees,synthetic_gold_paraphrase_heldout
+12,bank se paise kat gaye par school ko nahi mile,fees,synthetic_gold_paraphrase_heldout
+13,paisa jama karne ki aakhri tareekh kya hai,fees,synthetic_gold_paraphrase_heldout
+14,meri payment receipt abhi tak nahi mili,fees,synthetic_gold_paraphrase_heldout
+15,bhai behen dono padhte hain kuch chhoot milegi,fees,synthetic_gold_paraphrase_heldout
+16,bank se paise kat gaye par school ko nahi mile,fees,synthetic_gold_paraphrase_heldout
+17,paisa jama karne ki aakhri tareekh kya hai,fees,synthetic_gold_paraphrase_heldout
+18,meri payment receipt abhi tak nahi mili,fees,synthetic_gold_paraphrase_heldout
+19,bhai behen dono padhte hain kuch chhoot milegi,fees,synthetic_gold_paraphrase_heldout
+20,bank se paise kat gaye par school ko nahi mile,fees,synthetic_gold_paraphrase_heldout
+21,paisa jama karne ki aakhri tareekh kya hai,fees,synthetic_gold_paraphrase_heldout
+22,meri payment receipt abhi tak nahi mili,fees,synthetic_gold_paraphrase_heldout
+23,bhai behen dono padhte hain kuch chhoot milegi,fees,synthetic_gold_paraphrase_heldout
+24,bank se paise kat gaye par school ko nahi mile,fees,synthetic_gold_paraphrase_heldout
+25,paisa jama karne ki aakhri tareekh kya hai,fees,synthetic_gold_paraphrase_heldout
+26,bacche ko lene wali gaadi roz der se aati hai,transport,synthetic_gold_paraphrase_heldout
+27,hamara stop badal dijiye naye ghar ke paas,transport,synthetic_gold_paraphrase_heldout
+28,chalak sahab phone nahi uthate,transport,synthetic_gold_paraphrase_heldout
+29,gaadi me bheed bahut hoti hai seat nahi milti,transport,synthetic_gold_paraphrase_heldout
+30,bacche ko lene wali gaadi roz der se aati hai,transport,synthetic_gold_paraphrase_heldout
+31,hamara stop badal dijiye naye ghar ke paas,transport,synthetic_gold_paraphrase_heldout
+32,chalak sahab phone nahi uthate,transport,synthetic_gold_paraphrase_heldout
+33,gaadi me bheed bahut hoti hai seat nahi milti,transport,synthetic_gold_paraphrase_heldout
+34,bacche ko lene wali gaadi roz der se aati hai,transport,synthetic_gold_paraphrase_heldout
+35,hamara stop badal dijiye naye ghar ke paas,transport,synthetic_gold_paraphrase_heldout
+36,chalak sahab phone nahi uthate,transport,synthetic_gold_paraphrase_heldout
+37,gaadi me bheed bahut hoti hai seat nahi milti,transport,synthetic_gold_paraphrase_heldout
+38,bacche ko lene wali gaadi roz der se aati hai,transport,synthetic_gold_paraphrase_heldout
+39,hamara stop badal dijiye naye ghar ke paas,transport,synthetic_gold_paraphrase_heldout
+40,chalak sahab phone nahi uthate,transport,synthetic_gold_paraphrase_heldout
+41,gaadi me bheed bahut hoti hai seat nahi milti,transport,synthetic_gold_paraphrase_heldout
+42,bacche ko lene wali gaadi roz der se aati hai,transport,synthetic_gold_paraphrase_heldout
+43,hamara stop badal dijiye naye ghar ke paas,transport,synthetic_gold_paraphrase_heldout
+44,chalak sahab phone nahi uthate,transport,synthetic_gold_paraphrase_heldout
+45,gaadi me bheed bahut hoti hai seat nahi milti,transport,synthetic_gold_paraphrase_heldout
+46,bacche ko lene wali gaadi roz der se aati hai,transport,synthetic_gold_paraphrase_heldout
+47,hamara stop badal dijiye naye ghar ke paas,transport,synthetic_gold_paraphrase_heldout
+48,chalak sahab phone nahi uthate,transport,synthetic_gold_paraphrase_heldout
+49,gaadi me bheed bahut hoti hai seat nahi milti,transport,synthetic_gold_paraphrase_heldout
+50,bacche ko lene wali gaadi roz der se aati hai,transport,synthetic_gold_paraphrase_heldout
+51,kal baccha bimar tha chhutti manzoor kijiye,attendance,synthetic_gold_paraphrase_heldout
+52,galti se gerhaazir laga diya jabki wo aaya tha,attendance,synthetic_gold_paraphrase_heldout
+53,aadhe din ki chhutti chahiye doctor ke paas jana hai,attendance,synthetic_gold_paraphrase_heldout
+54,is term me haaziri kitne percent hai,attendance,synthetic_gold_paraphrase_heldout
+55,kal baccha bimar tha chhutti manzoor kijiye,attendance,synthetic_gold_paraphrase_heldout
+56,galti se gerhaazir laga diya jabki wo aaya tha,attendance,synthetic_gold_paraphrase_heldout
+57,aadhe din ki chhutti chahiye doctor ke paas jana hai,attendance,synthetic_gold_paraphrase_heldout
+58,is term me haaziri kitne percent hai,attendance,synthetic_gold_paraphrase_heldout
+59,kal baccha bimar tha chhutti manzoor kijiye,attendance,synthetic_gold_paraphrase_heldout
+60,galti se gerhaazir laga diya jabki wo aaya tha,attendance,synthetic_gold_paraphrase_heldout
+61,aadhe din ki chhutti chahiye doctor ke paas jana hai,attendance,synthetic_gold_paraphrase_heldout
+62,is term me haaziri kitne percent hai,attendance,synthetic_gold_paraphrase_heldout
+63,kal baccha bimar tha chhutti manzoor kijiye,attendance,synthetic_gold_paraphrase_heldout
+64,galti se gerhaazir laga diya jabki wo aaya tha,attendance,synthetic_gold_paraphrase_heldout
+65,aadhe din ki chhutti chahiye doctor ke paas jana hai,attendance,synthetic_gold_paraphrase_heldout
+66,is term me haaziri kitne percent hai,attendance,synthetic_gold_paraphrase_heldout
+67,kal baccha bimar tha chhutti manzoor kijiye,attendance,synthetic_gold_paraphrase_heldout
+68,galti se gerhaazir laga diya jabki wo aaya tha,attendance,synthetic_gold_paraphrase_heldout
+69,aadhe din ki chhutti chahiye doctor ke paas jana hai,attendance,synthetic_gold_paraphrase_heldout
+70,is term me haaziri kitne percent hai,attendance,synthetic_gold_paraphrase_heldout
+71,kal baccha bimar tha chhutti manzoor kijiye,attendance,synthetic_gold_paraphrase_heldout
+72,galti se gerhaazir laga diya jabki wo aaya tha,attendance,synthetic_gold_paraphrase_heldout
+73,aadhe din ki chhutti chahiye doctor ke paas jana hai,attendance,synthetic_gold_paraphrase_heldout
+74,is term me haaziri kitne percent hai,attendance,synthetic_gold_paraphrase_heldout
+75,kal baccha bimar tha chhutti manzoor kijiye,attendance,synthetic_gold_paraphrase_heldout
+76,pariksha ki samay sarini kab aayegi,exam,synthetic_gold_paraphrase_heldout
+77,number kam aaye hain dobara jaanch kijiye,exam,synthetic_gold_paraphrase_heldout
+78,pravesh patra download nahi ho raha,exam,synthetic_gold_paraphrase_heldout
+79,pathyakram bhej dijiye antim pariksha ka,exam,synthetic_gold_paraphrase_heldout
+80,pariksha ki samay sarini kab aayegi,exam,synthetic_gold_paraphrase_heldout
+81,number kam aaye hain dobara jaanch kijiye,exam,synthetic_gold_paraphrase_heldout
+82,pravesh patra download nahi ho raha,exam,synthetic_gold_paraphrase_heldout
+83,pathyakram bhej dijiye antim pariksha ka,exam,synthetic_gold_paraphrase_heldout
+84,pariksha ki samay sarini kab aayegi,exam,synthetic_gold_paraphrase_heldout
+85,number kam aaye hain dobara jaanch kijiye,exam,synthetic_gold_paraphrase_heldout
+86,pravesh patra download nahi ho raha,exam,synthetic_gold_paraphrase_heldout
+87,pathyakram bhej dijiye antim pariksha ka,exam,synthetic_gold_paraphrase_heldout
+88,pariksha ki samay sarini kab aayegi,exam,synthetic_gold_paraphrase_heldout
+89,number kam aaye hain dobara jaanch kijiye,exam,synthetic_gold_paraphrase_heldout
+90,pravesh patra download nahi ho raha,exam,synthetic_gold_paraphrase_heldout
+91,pathyakram bhej dijiye antim pariksha ka,exam,synthetic_gold_paraphrase_heldout
+92,pariksha ki samay sarini kab aayegi,exam,synthetic_gold_paraphrase_heldout
+93,number kam aaye hain dobara jaanch kijiye,exam,synthetic_gold_paraphrase_heldout
+94,pravesh patra download nahi ho raha,exam,synthetic_gold_paraphrase_heldout
+95,pathyakram bhej dijiye antim pariksha ka,exam,synthetic_gold_paraphrase_heldout
+96,pariksha ki samay sarini kab aayegi,exam,synthetic_gold_paraphrase_heldout
+97,number kam aaye hain dobara jaanch kijiye,exam,synthetic_gold_paraphrase_heldout
+98,pravesh patra download nahi ho raha,exam,synthetic_gold_paraphrase_heldout
+99,pathyakram bhej dijiye antim pariksha ka,exam,synthetic_gold_paraphrase_heldout
+100,pariksha ki samay sarini kab aayegi,exam,synthetic_gold_paraphrase_heldout
+101,dakhila lene ki aakhri tareekh bataiye,admission,synthetic_gold_paraphrase_heldout
+102,kya is kaksha me jagah khali hai,admission,synthetic_gold_paraphrase_heldout
+103,dakhile ke liye kaun se kagaz lagenge,admission,synthetic_gold_paraphrase_heldout
+104,prateeksha soochi me hamara naam kab aayega,admission,synthetic_gold_paraphrase_heldout
+105,dakhila lene ki aakhri tareekh bataiye,admission,synthetic_gold_paraphrase_heldout
+106,kya is kaksha me jagah khali hai,admission,synthetic_gold_paraphrase_heldout
+107,dakhile ke liye kaun se kagaz lagenge,admission,synthetic_gold_paraphrase_heldout
+108,prateeksha soochi me hamara naam kab aayega,admission,synthetic_gold_paraphrase_heldout
+109,dakhila lene ki aakhri tareekh bataiye,admission,synthetic_gold_paraphrase_heldout
+110,kya is kaksha me jagah khali hai,admission,synthetic_gold_paraphrase_heldout
+111,dakhile ke liye kaun se kagaz lagenge,admission,synthetic_gold_paraphrase_heldout
+112,prateeksha soochi me hamara naam kab aayega,admission,synthetic_gold_paraphrase_heldout
+113,dakhila lene ki aakhri tareekh bataiye,admission,synthetic_gold_paraphrase_heldout
+114,kya is kaksha me jagah khali hai,admission,synthetic_gold_paraphrase_heldout
+115,dakhile ke liye kaun se kagaz lagenge,admission,synthetic_gold_paraphrase_heldout
+116,prateeksha soochi me hamara naam kab aayega,admission,synthetic_gold_paraphrase_heldout
+117,dakhila lene ki aakhri tareekh bataiye,admission,synthetic_gold_paraphrase_heldout
+118,kya is kaksha me jagah khali hai,admission,synthetic_gold_paraphrase_heldout
+119,dakhile ke liye kaun se kagaz lagenge,admission,synthetic_gold_paraphrase_heldout
+120,prateeksha soochi me hamara naam kab aayega,admission,synthetic_gold_paraphrase_heldout
+121,dakhila lene ki aakhri tareekh bataiye,admission,synthetic_gold_paraphrase_heldout
+122,kya is kaksha me jagah khali hai,admission,synthetic_gold_paraphrase_heldout
+123,dakhile ke liye kaun se kagaz lagenge,admission,synthetic_gold_paraphrase_heldout
+124,prateeksha soochi me hamara naam kab aayega,admission,synthetic_gold_paraphrase_heldout
+125,dakhila lene ki aakhri tareekh bataiye,admission,synthetic_gold_paraphrase_heldout
+126,adhyapak grih karya jaanch nahi karte,complaint,synthetic_gold_paraphrase_heldout
+127,kaksha ka pankha band hai bahut garmi hai,complaint,synthetic_gold_paraphrase_heldout
+128,bade bacche pareshan karte hain,complaint,synthetic_gold_paraphrase_heldout
+129,shauchalay ganda hai safai nahi hoti,complaint,synthetic_gold_paraphrase_heldout
+130,adhyapak grih karya jaanch nahi karte,complaint,synthetic_gold_paraphrase_heldout
+131,kaksha ka pankha band hai bahut garmi hai,complaint,synthetic_gold_paraphrase_heldout
+132,bade bacche pareshan karte hain,complaint,synthetic_gold_paraphrase_heldout
+133,shauchalay ganda hai safai nahi hoti,complaint,synthetic_gold_paraphrase_heldout
+134,adhyapak grih karya jaanch nahi karte,complaint,synthetic_gold_paraphrase_heldout
+135,kaksha ka pankha band hai bahut garmi hai,complaint,synthetic_gold_paraphrase_heldout
+136,bade bacche pareshan karte hain,complaint,synthetic_gold_paraphrase_heldout
+137,shauchalay ganda hai safai nahi hoti,complaint,synthetic_gold_paraphrase_heldout
+138,adhyapak grih karya jaanch nahi karte,complaint,synthetic_gold_paraphrase_heldout
+139,kaksha ka pankha band hai bahut garmi hai,complaint,synthetic_gold_paraphrase_heldout
+140,bade bacche pareshan karte hain,complaint,synthetic_gold_paraphrase_heldout
+141,shauchalay ganda hai safai nahi hoti,complaint,synthetic_gold_paraphrase_heldout
+142,adhyapak grih karya jaanch nahi karte,complaint,synthetic_gold_paraphrase_heldout
+143,kaksha ka pankha band hai bahut garmi hai,complaint,synthetic_gold_paraphrase_heldout
+144,bade bacche pareshan karte hain,complaint,synthetic_gold_paraphrase_heldout
+145,shauchalay ganda hai safai nahi hoti,complaint,synthetic_gold_paraphrase_heldout
+146,adhyapak grih karya jaanch nahi karte,complaint,synthetic_gold_paraphrase_heldout
+147,kaksha ka pankha band hai bahut garmi hai,complaint,synthetic_gold_paraphrase_heldout
+148,bade bacche pareshan karte hain,complaint,synthetic_gold_paraphrase_heldout
+149,shauchalay ganda hai safai nahi hoti,complaint,synthetic_gold_paraphrase_heldout
+150,adhyapak grih karya jaanch nahi karte,complaint,synthetic_gold_paraphrase_heldout

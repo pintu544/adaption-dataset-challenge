@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>School Support Tickets — Dataset Improvement Demo</title>
+<style>body{font-family:system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#17202a}
+.card{border:1px solid #d5dbdb;border-radius:12px;padding:1rem;margin:1rem 0}.bad{background:#fdf2f2}.good{background:#eefaf1}
+code{background:#f2f3f4;padding:.1rem .3rem;border-radius:4px}table{border-collapse:collapse}td,th{border:1px solid #d5dbdb;padding:.4rem .7rem}</style></head>
+<body><h1>School Support Tickets: before → after</h1>
+<p>Hinglish/English school helpdesk messages classified into fees, transport, attendance, exam, admission, complaint.
+Original data was noisy, duplicated, imbalanced and partly mislabelled; the improved set is cleaned, deduplicated,
+label-audited and class-capped. Full method and numbers are in the README and <code>evaluation_results.json</code>.</p>
+<div class="card bad"><h2>Original example</h2><p>“SIR/MADAM BUS ROUTE 7 LATE AA RAHI HAI ROZ please reply asap!!!” — label: <b>fees</b> (wrong)</p></div>
+<div class="card good"><h2>Improved example</h2><p>“sir/madam bus route 7 late aa rahi hai roz please reply asap!” — label: <b>transport</b> (audited), flags: cleaned; deduped; label_audited</p></div>
+<p><a href="data/original.csv">original.csv</a> · <a href="data/improved.csv">improved.csv</a> · <a href="data/gold_test.csv">gold_test.csv</a></p>
+</body></html>

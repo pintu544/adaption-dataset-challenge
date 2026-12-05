@@ -1,0 +1,721 @@
+id,text,label,label_corrected,quality_flags,source
+1,please batao fees kab jama karni hai last date batao urgent,fees,False,augmented_paraphrase,augmented_paraphrase
+2,sir/madam transfer certificate submit karna hai jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+3,lost and found me bag mila kya mera please reply asap! thank you jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+4,please batao bus me seat nahi milti bacche ko,transport,False,augmented_paraphrase,augmented_paraphrase
+5,sir/madam bus me seat nahi milti bacche ko jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+6,documents ki list bhej dijiye admission ke liye class 7,admission,False,augmented_paraphrase,augmented_to_balance
+7,age criteria for nursery admission,admission,False,cleaned;deduped,improved_from_original
+8,syllabus for final exam please share,exam,False,cleaned;deduped,improved_from_original
+9,exam timetable kab aayega class 10 ka please reply asap! jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+10,exam timetable kab aayega class 2 ka jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+11,pickup time change ho gaya kya aaj please reply asap! dhanyavaad jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+12,teacher homework check nahi karte jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+13,please batao exam timetable kab aayega class 2 ka,exam,False,augmented_paraphrase,augmented_paraphrase
+14,please batao sir/madam exam centre change ho sakta hai kya,exam,False,augmented_paraphrase,augmented_paraphrase
+15,documents ki list bhej dijiye admission ke liye class 11,admission,False,augmented_paraphrase,augmented_to_balance
+16,sir/madam canteen ka khana kharab tha kal,complaint,False,cleaned;deduped,improved_from_original
+17,please batao transport fee alag se kyun liya gaya,fees,False,augmented_paraphrase,augmented_paraphrase
+18,please batao my fee receipt is not generated for june,fees,False,augmented_paraphrase,augmented_paraphrase
+19,sir/madam syllabus for final exam please share 🙏,exam,True,cleaned;deduped;label_audited,improved_from_original
+20,late fee charge kitna lagega,fees,False,cleaned;deduped,improved_from_original
+21,seat khali ho to admission confirm kijiye class 2,admission,False,augmented_paraphrase,augmented_to_balance
+22,please batao sir/madam online payment failed but money deducted for fees,fees,False,augmented_paraphrase,augmented_paraphrase
+23,half day leave chahiye doctor appointment hai dhanyavaad jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+24,teacher homework check nahi karte pls help jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+25,please batao sir/madam school fees me discount milega kya sibling ke liye dhanyavaad,fees,False,augmented_paraphrase,augmented_paraphrase
+26,van wala aaj aaya hi nahi urgent,transport,True,cleaned;deduped;label_audited,improved_from_original
+27,i paid tuition fee but portal shows pending jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+28,fee structure for class 12 please send,fees,True,cleaned;deduped;label_audited,improved_from_original
+29,please batao installment me fees de sakte hain kya please reply asap!,fees,False,augmented_paraphrase,augmented_paraphrase
+30,please batao fee structure for class 4 please send,fees,False,augmented_paraphrase,augmented_paraphrase
+31,please batao bus me seat nahi milti bacche ko please reply asap!,transport,False,augmented_paraphrase,augmented_paraphrase
+32,medical leave application class 11 ke liye please reply asap! jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+33,exam timetable kab aayega class 1 ka,exam,False,cleaned;deduped,improved_from_original
+34,sir/madam class 3 me seat available hai kya pls help,admission,True,cleaned;deduped;label_audited,improved_from_original
+35,senior bacche chhote baccho ko tang karte hain class 7,complaint,False,augmented_paraphrase,augmented_to_balance
+36,sir/madam admit card download nahi ho raha,exam,False,cleaned;deduped,improved_from_original
+37,sir/madam report card kab milega parents meeting me thank you,exam,True,cleaned;deduped;label_audited,improved_from_original
+38,office staff sunta nahi hai complaint darj kijiye class 4,complaint,False,augmented_paraphrase,augmented_to_balance
+39,please batao bus route 16 late aa rahi hai roz,transport,False,augmented_paraphrase,augmented_paraphrase
+40,fee structure for class 1 please send jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+41,please batao medical leave application class 10 ke liye,attendance,False,augmented_paraphrase,augmented_paraphrase
+42,please batao sick leave ke liye medical certificate chahiye kya,attendance,False,augmented_paraphrase,augmented_paraphrase
+43,bus route 11 late aa rahi hai roz jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+44,please batao class 2 me seat available hai kya,admission,False,augmented_paraphrase,augmented_paraphrase
+45,homework bahut zyada diya ja raha hai please reply asap! dhanyavaad jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+46,sir/madam syllabus for final exam please share,exam,False,cleaned;deduped,improved_from_original
+47,please batao teacher homework check nahi karte,complaint,False,augmented_paraphrase,augmented_paraphrase
+48,documents ki list bhej dijiye admission ke liye class 7,admission,False,augmented_paraphrase,augmented_to_balance
+49,my child missed the test retest hoga kya pls help jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+50,sir/madam installment me fees de sakte hain kya jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+51,please batao bus me seat nahi milti bacche ko dhanyavaad,transport,False,augmented_paraphrase,augmented_paraphrase
+52,result me marks galat aaye hain recheck karo please reply asap! jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+53,class 10 me seat available hai kya please reply asap!,admission,False,cleaned;deduped,improved_from_original
+54,please batao sir/madam transport fee alag se kyun liya gaya thank you,fees,False,augmented_paraphrase,augmented_paraphrase
+55,bus route 14 late aa rahi hai roz,transport,False,cleaned;deduped,improved_from_original
+56,please batao syllabus for final exam please share urgent,exam,False,augmented_paraphrase,augmented_paraphrase
+57,medical leave application class 11 ke liye 🙏 jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+58,senior bacche chhote baccho ko tang karte hain class 11,complaint,False,augmented_paraphrase,augmented_to_balance
+59,admission form last date kya hai please reply asap!,admission,False,cleaned;deduped,improved_from_original
+60,fee structure for class 12 please send jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+61,fee structure for class 12 please send please reply asap! jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+62,transfer certificate submit karna hai jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+63,seat khali ho to admission confirm kijiye class 6,admission,False,augmented_paraphrase,augmented_to_balance
+64,canteen me safai nahi hai khana kharab milta hai class 6,complaint,False,augmented_paraphrase,augmented_to_balance
+65,exam timetable kab aayega class 3 ka jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+66,medical leave application class 12 ke liye jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+67,teacher class me dhyaan nahi dete complaint hai class 1,complaint,False,augmented_paraphrase,augmented_to_balance
+68,school bus driver phone nahi utha raha please reply asap! jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+69,naya admission lena hai form kahan milega class 1,admission,False,augmented_paraphrase,augmented_to_balance
+70,van wala aaj aaya hi nahi,transport,False,cleaned;deduped,improved_from_original
+71,please batao my fee receipt is not generated for july urgent,fees,False,augmented_paraphrase,augmented_paraphrase
+72,sir/madam bus me seat nahi milti bacche ko,transport,False,cleaned;deduped,improved_from_original
+73,admit card download nahi ho raha dhanyavaad jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+74,please batao my child bus stop change karna hai please reply asap!,transport,False,augmented_paraphrase,augmented_paraphrase
+75,my fee receipt is not generated for october jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+76,documents kya kya chahiye admission ke liye jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+77,please batao staff ka behaviour rude tha office me please reply asap!,complaint,False,augmented_paraphrase,augmented_paraphrase
+78,transfer certificate jama kar diya admission ke liye class 8,admission,False,augmented_paraphrase,augmented_to_balance
+79,mera baccha kal absent tha leave approve karo please reply asap!,attendance,False,cleaned;deduped,improved_from_original
+80,class 10 me seat available hai kya,admission,False,cleaned;deduped,improved_from_original
+81,result me marks galat aaye hain recheck karo jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+82,canteen ka khana kharab tha kal please reply asap!,complaint,False,cleaned;deduped,improved_from_original
+83,sir/madam bus route 18 late aa rahi hai roz dhanyavaad jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+84,sir/madam bus route 4 late aa rahi hai roz jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+85,sir/madam syllabus for final exam please share jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+86,please batao sick leave ke liye medical certificate chahiye kya please reply asap!,attendance,False,augmented_paraphrase,augmented_paraphrase
+87,i paid tuition fee but portal shows pending thank you,fees,False,cleaned;deduped,improved_from_original
+88,school bus driver phone nahi utha raha please reply asap! thank you,transport,False,cleaned;deduped,improved_from_original
+89,please batao classroom me fan kharab hai garmi bahut hai please reply asap! urgent,complaint,False,augmented_paraphrase,augmented_paraphrase
+90,senior bacche chhote baccho ko tang karte hain class 3,complaint,False,augmented_paraphrase,augmented_to_balance
+91,sir/madam school bus driver phone nahi utha raha,transport,False,cleaned;deduped,improved_from_original
+92,class 2 me seat available hai kya please reply asap! jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+93,attendance galat mark hui hai present tha wo jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+94,please batao installment me fees de sakte hain kya pls help,fees,False,augmented_paraphrase,augmented_paraphrase
+95,please batao sir/madam attendance percentage kitna hai is term,attendance,False,augmented_paraphrase,augmented_paraphrase
+96,online admission form submit nahi ho raha urgent,admission,False,cleaned;deduped,improved_from_original
+97,please batao online payment failed but money deducted for fees please reply asap!,fees,False,augmented_paraphrase,augmented_paraphrase
+98,syllabus for final exam please share urgent jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+99,seat khali ho to admission confirm kijiye class 10,admission,False,augmented_paraphrase,augmented_to_balance
+100,admission form last date kya hai 🙏 jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+101,pickup time change ho gaya kya aaj jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+102,lost and found me bag mila kya mera thank you,complaint,False,cleaned;deduped,improved_from_original
+103,admit card download nahi ho raha pls help jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+104,sir/madam leave form kahan submit karna hai,attendance,False,cleaned;deduped,improved_from_original
+105,sir/madam gps tracking app me bus nahi dikh rahi pls help,transport,True,cleaned;deduped;label_audited,improved_from_original
+106,medical leave application class 12 ke liye,attendance,False,cleaned;deduped,improved_from_original
+107,attendance galat mark hui hai present tha wo dhanyavaad jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+108,please batao admission form last date kya hai dhanyavaad,admission,False,augmented_paraphrase,augmented_paraphrase
+109,half day leave chahiye doctor appointment hai please reply asap! pls help,attendance,False,cleaned;deduped,improved_from_original
+110,please batao bus route 12 late aa rahi hai roz dhanyavaad,transport,False,augmented_paraphrase,augmented_paraphrase
+111,sir/madam pickup time change ho gaya kya aaj,transport,False,cleaned;deduped,improved_from_original
+112,please batao fee structure for class 8 please send please reply asap!,fees,False,augmented_paraphrase,augmented_paraphrase
+113,canteen me safai nahi hai khana kharab milta hai class 6,complaint,False,augmented_paraphrase,augmented_to_balance
+114,office staff sunta nahi hai complaint darj kijiye class 12,complaint,False,augmented_paraphrase,augmented_to_balance
+115,please batao teacher homework check nahi karte pls help,complaint,False,augmented_paraphrase,augmented_paraphrase
+116,sir/madam washroom saaf nahi hai complaint hai jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+117,canteen me safai nahi hai khana kharab milta hai class 2,complaint,False,augmented_paraphrase,augmented_to_balance
+118,leave form kahan submit karna hai jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+119,sir/madam installment me fees de sakte hain kya,fees,False,cleaned;deduped,improved_from_original
+120,lost and found me bag mila kya mera thank you jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+121,please batao sir/madam lost and found me bag mila kya mera,complaint,False,augmented_paraphrase,augmented_paraphrase
+122,my child missed the test retest hoga kya pls help,exam,False,cleaned;deduped,improved_from_original
+123,please batao van wala aaj aaya hi nahi,transport,False,augmented_paraphrase,augmented_paraphrase
+124,medical leave application class 8 ke liye jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+125,online admission form submit nahi ho raha,admission,False,cleaned;deduped,improved_from_original
+126,office staff sunta nahi hai complaint darj kijiye class 4,complaint,False,augmented_paraphrase,augmented_to_balance
+127,school bus driver phone nahi utha raha please reply asap!,transport,False,cleaned;deduped,improved_from_original
+128,medical leave application class 4 ke liye thank you jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+129,fees kab jama karni hai last date batao jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+130,please batao sir/madam class 3 me seat available hai kya pls help,admission,False,augmented_paraphrase,augmented_paraphrase
+131,please batao documents kya kya chahiye admission ke liye,admission,False,augmented_paraphrase,augmented_paraphrase
+132,classroom me fan kharab hai garmi bahut hai please reply asap! urgent jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+133,practical exam ki date batao please reply asap!,exam,False,cleaned;deduped,improved_from_original
+134,installment me fees de sakte hain kya pls help,fees,False,cleaned;deduped,improved_from_original
+135,admit card download nahi ho raha pls help,exam,False,cleaned;deduped,improved_from_original
+136,practical exam ki date batao,exam,False,cleaned;deduped,improved_from_original
+137,late fee charge kitna lagega urgent jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+138,please batao sir/madam pickup time change ho gaya kya aaj,transport,False,augmented_paraphrase,augmented_paraphrase
+139,sir/madam gps tracking app me bus nahi dikh rahi,transport,False,cleaned;deduped,improved_from_original
+140,seat khali ho to admission confirm kijiye class 6,admission,False,augmented_paraphrase,augmented_to_balance
+141,please batao sir/madam bina inform kiye absent mark kar diya,attendance,False,augmented_paraphrase,augmented_paraphrase
+142,teacher class me dhyaan nahi dete complaint hai class 1,complaint,False,augmented_paraphrase,augmented_to_balance
+143,late fee charge kitna lagega please reply asap! pls help,fees,False,cleaned;deduped,improved_from_original
+144,result me marks galat aaye hain recheck karo please reply asap! 🙏 jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+145,please batao exam timetable kab aayega class 3 ka,exam,False,augmented_paraphrase,augmented_paraphrase
+146,medical leave application class 8 ke liye,attendance,False,cleaned;deduped,improved_from_original
+147,please batao admission form last date kya hai 🙏,admission,False,augmented_paraphrase,augmented_paraphrase
+148,sir/madam staff ka behaviour rude tha office me jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+149,please batao sir/madam sick leave ke liye medical certificate chahiye kya,attendance,False,augmented_paraphrase,augmented_paraphrase
+150,please batao leave form kahan submit karna hai,attendance,False,augmented_paraphrase,augmented_paraphrase
+151,senior bacche chhote baccho ko tang karte hain class 3,complaint,False,augmented_paraphrase,augmented_to_balance
+152,fee structure for class 3 please send,fees,False,cleaned;deduped,improved_from_original
+153,sir/madam online payment failed but money deducted for fees,fees,False,cleaned;deduped,improved_from_original
+154,office staff sunta nahi hai complaint darj kijiye class 12,complaint,False,augmented_paraphrase,augmented_to_balance
+155,teacher homework check nahi karte,complaint,False,cleaned;deduped,improved_from_original
+156,please batao fee structure for class 1 please send,fees,False,augmented_paraphrase,augmented_paraphrase
+157,seat khali ho to admission confirm kijiye class 2,admission,False,augmented_paraphrase,augmented_to_balance
+158,office staff sunta nahi hai complaint darj kijiye class 8,complaint,False,augmented_paraphrase,augmented_to_balance
+159,subah ki bus ka time kya hai kal se class 12,transport,False,augmented_paraphrase,augmented_to_balance
+160,admission form last date kya hai please reply asap! jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+161,please batao sir/madam installment me fees de sakte hain kya,fees,False,augmented_paraphrase,augmented_paraphrase
+162,transfer certificate jama kar diya admission ke liye class 8,admission,False,augmented_paraphrase,augmented_to_balance
+163,documents ki list bhej dijiye admission ke liye class 3,admission,False,augmented_paraphrase,augmented_to_balance
+164,sir/madam lost and found me bag mila kya mera,complaint,False,cleaned;deduped,improved_from_original
+165,bus me seat nahi milti bacche ko dhanyavaad,transport,False,cleaned;deduped,improved_from_original
+166,my fee receipt is not generated for november,fees,False,cleaned;deduped,improved_from_original
+167,my fee receipt is not generated for june,fees,False,cleaned;deduped,improved_from_original
+168,bus stop par baccha khada hai bus nahi aayi class 5,transport,False,augmented_paraphrase,augmented_to_balance
+169,bus route 11 late aa rahi hai roz pls help jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+170,please batao exam centre change ho sakta hai kya,exam,False,augmented_paraphrase,augmented_paraphrase
+171,sir/madam bus route 4 late aa rahi hai roz,transport,False,cleaned;deduped,improved_from_original
+172,transfer certificate jama kar diya admission ke liye class 12,admission,False,augmented_paraphrase,augmented_to_balance
+173,sir/madam school fees me discount milega kya sibling ke liye dhanyavaad,fees,False,cleaned;deduped,improved_from_original
+174,please batao admission form last date kya hai,admission,False,augmented_paraphrase,augmented_paraphrase
+175,please batao gps tracking app me bus nahi dikh rahi,transport,False,augmented_paraphrase,augmented_paraphrase
+176,practical exam ki date batao jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+177,please batao exam timetable kab aayega class 8 ka,exam,False,augmented_paraphrase,augmented_paraphrase
+178,bina inform kiye absent mark kar diya,attendance,False,cleaned;deduped,improved_from_original
+179,please batao practical exam ki date batao,exam,False,augmented_paraphrase,augmented_paraphrase
+180,please batao sir/madam report card kab milega parents meeting me thank you,exam,False,augmented_paraphrase,augmented_paraphrase
+181,teacher class me dhyaan nahi dete complaint hai class 9,complaint,False,augmented_paraphrase,augmented_to_balance
+182,please batao my child missed the test retest hoga kya,exam,False,augmented_paraphrase,augmented_paraphrase
+183,please batao sir/madam syllabus for final exam please share,exam,False,augmented_paraphrase,augmented_paraphrase
+184,report card kab milega parents meeting me please reply asap! dhanyavaad jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+185,sir/madam class 8 me seat available hai kya jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+186,sir/madam exam timetable kab aayega class 6 ka jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+187,please batao installment me fees de sakte hain kya urgent,fees,False,augmented_paraphrase,augmented_paraphrase
+188,please batao online payment failed but money deducted for fees,fees,False,augmented_paraphrase,augmented_paraphrase
+189,office staff sunta nahi hai complaint darj kijiye class 4,complaint,False,augmented_paraphrase,augmented_to_balance
+190,exam timetable kab aayega class 6 ka jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+191,sir/madam transfer certificate submit karna hai,admission,False,cleaned;deduped,improved_from_original
+192,sir/madam school bus driver phone nahi utha raha jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+193,please batao admit card download nahi ho raha,exam,False,augmented_paraphrase,augmented_paraphrase
+194,naya admission lena hai form kahan milega class 9,admission,False,augmented_paraphrase,augmented_to_balance
+195,please batao fee structure for class 9 please send please reply asap! pls help,fees,False,augmented_paraphrase,augmented_paraphrase
+196,please batao result me marks galat aaye hain recheck karo please reply asap!,exam,False,augmented_paraphrase,augmented_paraphrase
+197,sir/madam online admission form submit nahi ho raha,admission,False,cleaned;deduped,improved_from_original
+198,admission test kab hoga naye students ka,exam,True,cleaned;deduped;label_audited,improved_from_original
+199,please batao attendance percentage kitna hai is term,attendance,False,augmented_paraphrase,augmented_paraphrase
+200,naya admission lena hai form kahan milega class 1,admission,False,augmented_paraphrase,augmented_to_balance
+201,sir/madam report card kab milega parents meeting me thank you jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+202,transport fee alag se kyun liya gaya please reply asap!,fees,True,cleaned;deduped;label_audited,improved_from_original
+203,washroom saaf nahi hai complaint hai jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+204,result me marks galat aaye hain recheck karo,exam,False,cleaned;deduped,improved_from_original
+205,please batao van wala aaj aaya hi nahi urgent,transport,False,augmented_paraphrase,augmented_paraphrase
+206,exam timetable kab aayega class 12 ka pls help,exam,False,cleaned;deduped,improved_from_original
+207,teacher class me dhyaan nahi dete complaint hai class 9,complaint,False,augmented_paraphrase,augmented_to_balance
+208,leave form kahan submit karna hai pls help jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+209,attendance galat mark hui hai present tha wo,attendance,False,cleaned;deduped,improved_from_original
+210,medical leave application class 3 ke liye jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+211,fee structure for class 8 please send please reply asap! jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+212,half day leave chahiye doctor appointment hai dhanyavaad,attendance,False,cleaned;deduped,improved_from_original
+213,canteen me safai nahi hai khana kharab milta hai class 2,complaint,False,augmented_paraphrase,augmented_to_balance
+214,my fee receipt is not generated for october please reply asap!,fees,False,cleaned;deduped,improved_from_original
+215,please batao canteen ka khana kharab tha kal dhanyavaad,complaint,False,augmented_paraphrase,augmented_paraphrase
+216,online payment failed but money deducted for fees please reply asap!,fees,True,cleaned;deduped;label_audited,improved_from_original
+217,please batao my fee receipt is not generated for november,fees,False,augmented_paraphrase,augmented_paraphrase
+218,class 5 me seat available hai kya jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+219,please batao medical leave application class 7 ke liye please reply asap!,attendance,False,augmented_paraphrase,augmented_paraphrase
+220,please batao my fee receipt is not generated for october,fees,False,augmented_paraphrase,augmented_paraphrase
+221,please batao admission test kab hoga naye students ka please reply asap!,exam,False,augmented_paraphrase,augmented_paraphrase
+222,age criteria for nursery admission jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+223,late fee charge kitna lagega please reply asap! pls help jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+224,sir/madam attendance galat mark hui hai present tha wo jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+225,please batao fee structure for class 10 please send,fees,False,augmented_paraphrase,augmented_paraphrase
+226,van wala aaj aaya hi nahi 🙏,transport,False,cleaned;deduped,improved_from_original
+227,bus stop par baccha khada hai bus nahi aayi class 1,transport,False,augmented_paraphrase,augmented_to_balance
+228,my fee receipt is not generated for june jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+229,fee structure for class 10 please send,fees,False,cleaned;deduped,improved_from_original
+230,washroom saaf nahi hai complaint hai,complaint,False,cleaned;deduped,improved_from_original
+231,fee structure for class 12 please send please reply asap!,fees,False,cleaned;deduped,improved_from_original
+232,please batao sir/madam leave form kahan submit karna hai 🙏,attendance,False,augmented_paraphrase,augmented_paraphrase
+233,leave form kahan submit karna hai pls help,attendance,False,cleaned;deduped,improved_from_original
+234,mera baccha kal absent tha leave approve karo,attendance,False,cleaned;deduped,improved_from_original
+235,bus me seat nahi milti bacche ko please reply asap!,transport,True,cleaned;deduped;label_audited,improved_from_original
+236,canteen ka khana kharab tha kal please reply asap! jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+237,sir/madam gps tracking app me bus nahi dikh rahi pls help jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+238,please batao exam timetable kab aayega class 12 ka pls help,exam,False,augmented_paraphrase,augmented_paraphrase
+239,pickup time change ho gaya kya aaj,transport,False,cleaned;deduped,improved_from_original
+240,my fee receipt is not generated for july dhanyavaad,fees,True,cleaned;deduped;label_audited,improved_from_original
+241,transfer certificate jama kar diya admission ke liye class 4,admission,False,augmented_paraphrase,augmented_to_balance
+242,my fee receipt is not generated for october please reply asap! jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+243,sir/madam pickup time change ho gaya kya aaj jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+244,please batao pickup time change ho gaya kya aaj please reply asap! dhanyavaad,transport,False,augmented_paraphrase,augmented_paraphrase
+245,fees kab jama karni hai last date batao please reply asap!,fees,False,cleaned;deduped,improved_from_original
+246,please batao half day leave chahiye doctor appointment hai dhanyavaad,attendance,False,augmented_paraphrase,augmented_paraphrase
+247,bus route 16 late aa rahi hai roz,transport,False,cleaned;deduped,improved_from_original
+248,bina inform kiye absent mark kar diya please reply asap! pls help,attendance,False,cleaned;deduped,improved_from_original
+249,please batao mera baccha kal absent tha leave approve karo 🙏,attendance,False,augmented_paraphrase,augmented_paraphrase
+250,sir/madam medical leave application class 6 ke liye jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+251,please batao school bus driver phone nahi utha raha 🙏,transport,False,augmented_paraphrase,augmented_paraphrase
+252,mera baccha kal absent tha leave approve karo please reply asap! jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+253,waiting list me naam kab aayega pls help jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+254,school fees me discount milega kya sibling ke liye please reply asap! jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+255,sir/madam medical leave application class 6 ke liye,attendance,False,cleaned;deduped,improved_from_original
+256,please batao online admission form submit nahi ho raha,admission,False,augmented_paraphrase,augmented_paraphrase
+257,seat khali ho to admission confirm kijiye class 10,admission,False,augmented_paraphrase,augmented_to_balance
+258,please batao mera baccha kal absent tha leave approve karo thank you,attendance,False,augmented_paraphrase,augmented_paraphrase
+259,sir/madam my fee receipt is not generated for may jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+260,online admission form submit nahi ho raha urgent jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+261,school bus driver phone nahi utha raha jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+262,please batao attendance galat mark hui hai present tha wo,attendance,False,augmented_paraphrase,augmented_paraphrase
+263,sir/madam bina inform kiye absent mark kar diya,attendance,False,cleaned;deduped,improved_from_original
+264,result me marks galat aaye hain recheck karo please reply asap! 🙏,exam,False,cleaned;deduped,improved_from_original
+265,canteen me safai nahi hai khana kharab milta hai class 6,complaint,False,augmented_paraphrase,augmented_to_balance
+266,admission form last date kya hai dhanyavaad,admission,False,cleaned;deduped,improved_from_original
+267,please batao sir/madam exam timetable kab aayega class 9 ka dhanyavaad,exam,False,augmented_paraphrase,augmented_paraphrase
+268,please batao transfer certificate submit karna hai,admission,False,augmented_paraphrase,augmented_paraphrase
+269,senior bacche chhote baccho ko tang karte hain class 3,complaint,False,augmented_paraphrase,augmented_to_balance
+270,subah ki bus ka time kya hai kal se class 8,transport,False,augmented_paraphrase,augmented_to_balance
+271,please batao medical leave application class 4 ke liye thank you,attendance,False,augmented_paraphrase,augmented_paraphrase
+272,please batao practical exam ki date batao please reply asap!,exam,False,augmented_paraphrase,augmented_paraphrase
+273,medical leave application class 2 ke liye jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+274,transfer certificate jama kar diya admission ke liye class 4,admission,False,augmented_paraphrase,augmented_to_balance
+275,please batao school fees me discount milega kya sibling ke liye please reply asap!,fees,False,augmented_paraphrase,augmented_paraphrase
+276,canteen ka khana kharab tha kal dhanyavaad jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+277,sir/madam bus route 18 late aa rahi hai roz dhanyavaad,transport,False,cleaned;deduped,improved_from_original
+278,admit card download nahi ho raha thank you jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+279,please batao medical leave application class 5 ke liye,attendance,False,augmented_paraphrase,augmented_paraphrase
+280,please batao school fees me discount milega kya sibling ke liye,fees,False,augmented_paraphrase,augmented_paraphrase
+281,sir/madam result me marks galat aaye hain recheck karo urgent,exam,False,cleaned;deduped,improved_from_original
+282,senior bacche chhote baccho ko tang karte hain class 7,complaint,False,augmented_paraphrase,augmented_to_balance
+283,attendance galat mark hui hai present tha wo pls help jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+284,half day leave chahiye doctor appointment hai please reply asap! pls help jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+285,exam timetable kab aayega class 10 ka jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+286,documents ki list bhej dijiye admission ke liye class 3,admission,False,augmented_paraphrase,augmented_to_balance
+287,sir/madam exam timetable kab aayega class 9 ka dhanyavaad jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+288,please batao sir/madam age criteria for nursery admission,admission,False,augmented_paraphrase,augmented_paraphrase
+289,medical leave application class 10 ke liye jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+290,exam centre change ho sakta hai kya,exam,False,cleaned;deduped,improved_from_original
+291,admission test kab hoga naye students ka please reply asap!,exam,True,cleaned;deduped;label_audited,improved_from_original
+292,please batao lost and found me bag mila kya mera please reply asap! thank you,complaint,False,augmented_paraphrase,augmented_paraphrase
+293,please batao attendance galat mark hui hai present tha wo please reply asap!,attendance,False,augmented_paraphrase,augmented_paraphrase
+294,fee structure for class 3 please send jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+295,please batao waiting list me naam kab aayega,admission,False,augmented_paraphrase,augmented_paraphrase
+296,sir/madam my fee receipt is not generated for may,fees,False,cleaned;deduped,improved_from_original
+297,bus route 12 late aa rahi hai roz thank you jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+298,subah ki bus ka time kya hai kal se class 4,transport,False,augmented_paraphrase,augmented_to_balance
+299,sir/madam practical exam ki date batao,exam,False,cleaned;deduped,improved_from_original
+300,please batao washroom saaf nahi hai complaint hai,complaint,False,augmented_paraphrase,augmented_paraphrase
+301,van wala aaj aaya hi nahi please reply asap!,transport,False,cleaned;deduped,improved_from_original
+302,van wala aaj aaya hi nahi urgent jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+303,bus route 12 late aa rahi hai roz dhanyavaad jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+304,transfer certificate jama kar diya admission ke liye class 12,admission,False,augmented_paraphrase,augmented_to_balance
+305,naya admission lena hai form kahan milega class 1,admission,False,augmented_paraphrase,augmented_to_balance
+306,please batao bus route 12 late aa rahi hai roz thank you,transport,False,augmented_paraphrase,augmented_paraphrase
+307,homework bahut zyada diya ja raha hai please reply asap! dhanyavaad,complaint,False,cleaned;deduped,improved_from_original
+308,driver sahab tez chalate hain complaint transport me class 7,transport,False,augmented_paraphrase,augmented_to_balance
+309,online payment failed but money deducted for fees,fees,False,cleaned;deduped,improved_from_original
+310,admit card download nahi ho raha dhanyavaad,exam,False,cleaned;deduped,improved_from_original
+311,teacher class me dhyaan nahi dete complaint hai class 5,complaint,False,augmented_paraphrase,augmented_to_balance
+312,pickup time change ho gaya kya aaj pls help,transport,False,cleaned;deduped,improved_from_original
+313,canteen me safai nahi hai khana kharab milta hai class 10,complaint,False,augmented_paraphrase,augmented_to_balance
+314,sir/madam online admission form submit nahi ho raha jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+315,sir/madam transport fee alag se kyun liya gaya thank you jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+316,bus route 12 late aa rahi hai roz dhanyavaad,transport,False,cleaned;deduped,improved_from_original
+317,naya admission lena hai form kahan milega class 5,admission,False,augmented_paraphrase,augmented_to_balance
+318,please batao sir/madam van wala aaj aaya hi nahi,transport,False,augmented_paraphrase,augmented_paraphrase
+319,office staff sunta nahi hai complaint darj kijiye class 8,complaint,False,augmented_paraphrase,augmented_to_balance
+320,sir/madam age criteria for nursery admission jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+321,please batao sir/madam washroom saaf nahi hai complaint hai,complaint,False,augmented_paraphrase,augmented_paraphrase
+322,class 2 me seat available hai kya,admission,True,cleaned;deduped;label_audited,improved_from_original
+323,sir/madam age criteria for nursery admission,admission,False,cleaned;deduped,improved_from_original
+324,please batao class 9 me seat available hai kya please reply asap!,admission,False,augmented_paraphrase,augmented_paraphrase
+325,sir/madam my fee receipt is not generated for june jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+326,please batao pickup time change ho gaya kya aaj pls help,transport,False,augmented_paraphrase,augmented_paraphrase
+327,teacher class me dhyaan nahi dete complaint hai class 5,complaint,False,augmented_paraphrase,augmented_to_balance
+328,medical leave application class 5 ke liye jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+329,office staff sunta nahi hai complaint darj kijiye class 4,complaint,False,augmented_paraphrase,augmented_to_balance
+330,my fee receipt is not generated for november jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+331,please batao sir/madam admit card download nahi ho raha,exam,False,augmented_paraphrase,augmented_paraphrase
+332,teacher class me dhyaan nahi dete complaint hai class 1,complaint,False,augmented_paraphrase,augmented_to_balance
+333,please batao my child bus stop change karna hai,transport,False,augmented_paraphrase,augmented_paraphrase
+334,sir/madam my fee receipt is not generated for august jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+335,seat khali ho to admission confirm kijiye class 6,admission,False,augmented_paraphrase,augmented_to_balance
+336,canteen me safai nahi hai khana kharab milta hai class 10,complaint,False,augmented_paraphrase,augmented_to_balance
+337,please batao school bus driver phone nahi utha raha please reply asap!,transport,False,augmented_paraphrase,augmented_paraphrase
+338,transport fee alag se kyun liya gaya please reply asap! jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+339,please batao canteen ka khana kharab tha kal please reply asap!,complaint,False,augmented_paraphrase,augmented_paraphrase
+340,documents ki list bhej dijiye admission ke liye class 11,admission,False,augmented_paraphrase,augmented_to_balance
+341,homework bahut zyada diya ja raha hai please reply asap! thank you,complaint,False,cleaned;deduped,improved_from_original
+342,please batao fee structure for class 3 please send,fees,False,augmented_paraphrase,augmented_paraphrase
+343,report card kab milega parents meeting me urgent,exam,False,cleaned;deduped,improved_from_original
+344,transfer certificate jama kar diya admission ke liye class 8,admission,False,augmented_paraphrase,augmented_to_balance
+345,sir/madam leave form kahan submit karna hai 🙏 jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+346,please batao sir/madam my child bus stop change karna hai,transport,False,augmented_paraphrase,augmented_paraphrase
+347,leave form kahan submit karna hai thank you jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+348,mera baccha kal absent tha leave approve karo thank you jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+349,naya admission lena hai form kahan milega class 9,admission,False,augmented_paraphrase,augmented_to_balance
+350,please batao sir/madam my fee receipt is not generated for may,fees,False,augmented_paraphrase,augmented_paraphrase
+351,bus me seat nahi milti bacche ko,transport,False,cleaned;deduped,improved_from_original
+352,please batao exam timetable kab aayega class 10 ka,exam,False,augmented_paraphrase,augmented_paraphrase
+353,senior bacche chhote baccho ko tang karte hain class 7,complaint,False,augmented_paraphrase,augmented_to_balance
+354,canteen me safai nahi hai khana kharab milta hai class 2,complaint,False,augmented_paraphrase,augmented_to_balance
+355,fee structure for class 4 please send jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+356,sir/madam canteen ka khana kharab tha kal jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+357,sir/madam online payment failed but money deducted for fees jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+358,admit card download nahi ho raha jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+359,please batao sir/madam bus route 4 late aa rahi hai roz,transport,False,augmented_paraphrase,augmented_paraphrase
+360,practical exam ki date batao please reply asap! jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+361,practical exam ki date batao please reply asap! 🙏 jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+362,mera baccha kal absent tha leave approve karo thank you,attendance,False,cleaned;deduped,improved_from_original
+363,office staff sunta nahi hai complaint darj kijiye class 12,complaint,False,augmented_paraphrase,augmented_to_balance
+364,installment me fees de sakte hain kya please reply asap!,fees,False,cleaned;deduped,improved_from_original
+365,sir/madam washroom saaf nahi hai complaint hai,complaint,False,cleaned;deduped,improved_from_original
+366,please batao i paid tuition fee but portal shows pending,fees,False,augmented_paraphrase,augmented_paraphrase
+367,medical leave application class 10 ke liye,attendance,False,cleaned;deduped,improved_from_original
+368,fee structure for class 9 please send please reply asap! pls help,fees,False,cleaned;deduped,improved_from_original
+369,seat khali ho to admission confirm kijiye class 2,admission,False,augmented_paraphrase,augmented_to_balance
+370,online payment failed but money deducted for fees please reply asap! jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+371,canteen me safai nahi hai khana kharab milta hai class 6,complaint,False,augmented_paraphrase,augmented_to_balance
+372,teacher class me dhyaan nahi dete complaint hai class 9,complaint,False,augmented_paraphrase,augmented_to_balance
+373,subah ki bus ka time kya hai kal se class 4,transport,False,augmented_paraphrase,augmented_to_balance
+374,half day leave chahiye doctor appointment hai thank you jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+375,please batao sir/madam canteen ka khana kharab tha kal,complaint,False,augmented_paraphrase,augmented_paraphrase
+376,please batao lost and found me bag mila kya mera thank you,complaint,False,augmented_paraphrase,augmented_paraphrase
+377,admit card download nahi ho raha urgent,exam,False,cleaned;deduped,improved_from_original
+378,bus me seat nahi milti bacche ko please reply asap! jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+379,please batao staff ka behaviour rude tha office me,complaint,False,augmented_paraphrase,augmented_paraphrase
+380,please batao van wala aaj aaya hi nahi please reply asap!,transport,False,augmented_paraphrase,augmented_paraphrase
+381,bus stop par baccha khada hai bus nahi aayi class 1,transport,False,augmented_paraphrase,augmented_to_balance
+382,please batao class 10 me seat available hai kya,admission,False,augmented_paraphrase,augmented_paraphrase
+383,please batao sir/madam class 8 me seat available hai kya,admission,False,augmented_paraphrase,augmented_paraphrase
+384,medical leave application class 3 ke liye,attendance,False,cleaned;deduped,improved_from_original
+385,exam timetable kab aayega class 6 ka,exam,False,cleaned;deduped,improved_from_original
+386,fee structure for class 8 please send please reply asap!,fees,False,cleaned;deduped,improved_from_original
+387,teacher class me dhyaan nahi dete complaint hai class 5,complaint,False,augmented_paraphrase,augmented_to_balance
+388,please batao my child missed the test retest hoga kya urgent,exam,False,augmented_paraphrase,augmented_paraphrase
+389,class 9 me seat available hai kya please reply asap! jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+390,waiting list me naam kab aayega jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+391,late fee charge kitna lagega jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+392,my fee receipt is not generated for october,fees,False,cleaned;deduped,improved_from_original
+393,exam timetable kab aayega class 8 ka,exam,False,cleaned;deduped,improved_from_original
+394,please batao sir/madam fee structure for class 2 please send,fees,False,augmented_paraphrase,augmented_paraphrase
+395,class 5 me seat available hai kya,admission,False,cleaned;deduped,improved_from_original
+396,please batao pickup time change ho gaya kya aaj,transport,False,augmented_paraphrase,augmented_paraphrase
+397,admit card download nahi ho raha,exam,False,cleaned;deduped,improved_from_original
+398,result me marks galat aaye hain recheck karo please reply asap!,exam,False,cleaned;deduped,improved_from_original
+399,please batao late fee charge kitna lagega urgent,fees,False,augmented_paraphrase,augmented_paraphrase
+400,please batao exam timetable kab aayega class 6 ka,exam,False,augmented_paraphrase,augmented_paraphrase
+401,class 2 me seat available hai kya please reply asap!,admission,False,cleaned;deduped,improved_from_original
+402,please batao sir/madam mera baccha kal absent tha leave approve karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+403,please batao class 2 me seat available hai kya please reply asap!,admission,False,augmented_paraphrase,augmented_paraphrase
+404,my fee receipt is not generated for july dhanyavaad jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+405,please batao half day leave chahiye doctor appointment hai please reply asap! dhanyavaad,attendance,False,augmented_paraphrase,augmented_paraphrase
+406,fee structure for class 10 please send jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+407,practical exam ki date batao please reply asap! 🙏,exam,True,cleaned;deduped;label_audited,improved_from_original
+408,seat khali ho to admission confirm kijiye class 6,admission,False,augmented_paraphrase,augmented_to_balance
+409,sir/madam van wala aaj aaya hi nahi jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+410,sir/madam exam timetable kab aayega class 6 ka,exam,True,cleaned;deduped;label_audited,improved_from_original
+411,installment me fees de sakte hain kya jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+412,attendance percentage kitna hai is term,attendance,True,cleaned;deduped;label_audited,improved_from_original
+413,please batao medical leave application class 8 ke liye,attendance,False,augmented_paraphrase,augmented_paraphrase
+414,my fee receipt is not generated for july urgent,fees,False,cleaned;deduped,improved_from_original
+415,bina inform kiye absent mark kar diya please reply asap!,attendance,False,cleaned;deduped,improved_from_original
+416,late fee charge kitna lagega urgent,fees,False,cleaned;deduped,improved_from_original
+417,please batao medical leave application class 3 ke liye,attendance,False,augmented_paraphrase,augmented_paraphrase
+418,homework bahut zyada diya ja raha hai please reply asap! thank you jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+419,mera baccha kal absent tha leave approve karo 🙏,attendance,False,cleaned;deduped,improved_from_original
+420,sir/madam admit card download nahi ho raha jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+421,sir/madam exam centre change ho sakta hai kya,exam,False,cleaned;deduped,improved_from_original
+422,seat khali ho to admission confirm kijiye class 2,admission,False,augmented_paraphrase,augmented_to_balance
+423,teacher class me dhyaan nahi dete complaint hai class 9,complaint,False,augmented_paraphrase,augmented_to_balance
+424,school fees me discount milega kya sibling ke liye jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+425,classroom me fan kharab hai garmi bahut hai please reply asap! urgent,complaint,False,cleaned;deduped,improved_from_original
+426,sir/madam mera baccha kal absent tha leave approve karo,attendance,False,cleaned;deduped,improved_from_original
+427,transport fee alag se kyun liya gaya,fees,True,cleaned;deduped;label_audited,improved_from_original
+428,leave form kahan submit karna hai,attendance,False,cleaned;deduped,improved_from_original
+429,please batao fees kab jama karni hai last date batao,fees,False,augmented_paraphrase,augmented_paraphrase
+430,teacher class me dhyaan nahi dete complaint hai class 5,complaint,False,augmented_paraphrase,augmented_to_balance
+431,attendance galat mark hui hai present tha wo dhanyavaad,attendance,False,cleaned;deduped,improved_from_original
+432,my fee receipt is not generated for july urgent jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+433,please batao fee structure for class 12 please send,fees,False,augmented_paraphrase,augmented_paraphrase
+434,bus me seat nahi milti bacche ko jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+435,please batao half day leave chahiye doctor appointment hai thank you,attendance,False,augmented_paraphrase,augmented_paraphrase
+436,class 1 me seat available hai kya dhanyavaad jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+437,documents ki list bhej dijiye admission ke liye class 7,admission,False,augmented_paraphrase,augmented_to_balance
+438,pickup time change ho gaya kya aaj please reply asap! dhanyavaad,transport,False,cleaned;deduped,improved_from_original
+439,lost and found me bag mila kya mera please reply asap! jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+440,bina inform kiye absent mark kar diya jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+441,please batao homework bahut zyada diya ja raha hai please reply asap! dhanyavaad,complaint,False,augmented_paraphrase,augmented_paraphrase
+442,please batao medical leave application class 11 ke liye 🙏,attendance,False,augmented_paraphrase,augmented_paraphrase
+443,class 1 me seat available hai kya dhanyavaad,admission,False,cleaned;deduped,improved_from_original
+444,medical leave application class 11 ke liye please reply asap!,attendance,False,cleaned;deduped,improved_from_original
+445,homework bahut zyada diya ja raha hai,complaint,False,cleaned;deduped,improved_from_original
+446,school fees me discount milega kya sibling ke liye,fees,False,cleaned;deduped,improved_from_original
+447,senior bacche chhote baccho ko tang karte hain class 3,complaint,False,augmented_paraphrase,augmented_to_balance
+448,please batao medical leave application class 11 ke liye please reply asap!,attendance,False,augmented_paraphrase,augmented_paraphrase
+449,canteen ka khana kharab tha kal,complaint,False,cleaned;deduped,improved_from_original
+450,exam timetable kab aayega class 12 ka pls help jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+451,waiting list me naam kab aayega,admission,False,cleaned;deduped,improved_from_original
+452,sir/madam school fees me discount milega kya sibling ke liye dhanyavaad jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+453,documents ki list bhej dijiye admission ke liye class 11,admission,False,augmented_paraphrase,augmented_to_balance
+454,please batao lost and found me bag mila kya mera please reply asap!,complaint,False,augmented_paraphrase,augmented_paraphrase
+455,bus stop par baccha khada hai bus nahi aayi class 5,transport,False,augmented_paraphrase,augmented_to_balance
+456,please batao school bus driver phone nahi utha raha,transport,False,augmented_paraphrase,augmented_paraphrase
+457,please batao sir/madam my fee receipt is not generated for june,fees,False,augmented_paraphrase,augmented_paraphrase
+458,exam timetable kab aayega class 3 ka,exam,False,cleaned;deduped,improved_from_original
+459,please batao class 5 me seat available hai kya,admission,False,augmented_paraphrase,augmented_paraphrase
+460,please batao online admission form submit nahi ho raha urgent,admission,False,augmented_paraphrase,augmented_paraphrase
+461,sir/madam result me marks galat aaye hain recheck karo jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+462,lost and found me bag mila kya mera,complaint,False,cleaned;deduped,improved_from_original
+463,fee structure for class 4 please send,fees,False,cleaned;deduped,improved_from_original
+464,attendance galat mark hui hai present tha wo pls help,attendance,False,cleaned;deduped,improved_from_original
+465,half day leave chahiye doctor appointment hai jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+466,please batao leave form kahan submit karna hai thank you,attendance,False,augmented_paraphrase,augmented_paraphrase
+467,canteen me safai nahi hai khana kharab milta hai class 10,complaint,False,augmented_paraphrase,augmented_to_balance
+468,please batao sir/madam medical leave application class 6 ke liye,attendance,False,augmented_paraphrase,augmented_paraphrase
+469,senior bacche chhote baccho ko tang karte hain class 11,complaint,False,augmented_paraphrase,augmented_to_balance
+470,my child bus stop change karna hai,transport,False,cleaned;deduped,improved_from_original
+471,sir/madam my child bus stop change karna hai,transport,False,cleaned;deduped,improved_from_original
+472,office staff sunta nahi hai complaint darj kijiye class 8,complaint,False,augmented_paraphrase,augmented_to_balance
+473,sir/madam practical exam ki date batao jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+474,mera baccha kal absent tha leave approve karo jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+475,please batao late fee charge kitna lagega,fees,False,augmented_paraphrase,augmented_paraphrase
+476,please batao mera baccha kal absent tha leave approve karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+477,naya admission lena hai form kahan milega class 5,admission,False,augmented_paraphrase,augmented_to_balance
+478,documents ki list bhej dijiye admission ke liye class 7,admission,False,augmented_paraphrase,augmented_to_balance
+479,please batao leave form kahan submit karna hai pls help,attendance,False,augmented_paraphrase,augmented_paraphrase
+480,please batao sir/madam online admission form submit nahi ho raha,admission,False,augmented_paraphrase,augmented_paraphrase
+481,transfer certificate jama kar diya admission ke liye class 8,admission,False,augmented_paraphrase,augmented_to_balance
+482,fees kab jama karni hai last date batao please reply asap! jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+483,installment me fees de sakte hain kya please reply asap! jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+484,i paid tuition fee but portal shows pending thank you jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+485,sir/madam sick leave ke liye medical certificate chahiye kya jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+486,fee structure for class 1 please send,fees,True,cleaned;deduped;label_audited,improved_from_original
+487,please batao report card kab milega parents meeting me please reply asap! dhanyavaad,exam,False,augmented_paraphrase,augmented_paraphrase
+488,bina inform kiye absent mark kar diya please reply asap! pls help jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+489,fees kab jama karni hai last date batao urgent,fees,False,cleaned;deduped,improved_from_original
+490,please batao half day leave chahiye doctor appointment hai,attendance,False,augmented_paraphrase,augmented_paraphrase
+491,please batao sir/madam syllabus for final exam please share 🙏,exam,False,augmented_paraphrase,augmented_paraphrase
+492,senior students bullying kar rahe hain jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+493,please batao senior students bullying kar rahe hain,complaint,False,augmented_paraphrase,augmented_paraphrase
+494,bus me seat nahi milti bacche ko dhanyavaad jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+495,class 2 me seat available hai kya jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+496,driver sahab tez chalate hain complaint transport me class 3,transport,False,augmented_paraphrase,augmented_to_balance
+497,lost and found me bag mila kya mera please reply asap! thank you,complaint,False,cleaned;deduped,improved_from_original
+498,teacher class me dhyaan nahi dete complaint hai class 1,complaint,False,augmented_paraphrase,augmented_to_balance
+499,admission form last date kya hai,admission,False,cleaned;deduped,improved_from_original
+500,sir/madam my child bus stop change karna hai jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+501,bus route 9 late aa rahi hai roz please reply asap!,transport,True,cleaned;deduped;label_audited,improved_from_original
+502,transfer certificate jama kar diya admission ke liye class 4,admission,False,augmented_paraphrase,augmented_to_balance
+503,sir/madam lost and found me bag mila kya mera jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+504,sir/madam gps tracking app me bus nahi dikh rahi jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+505,exam timetable kab aayega class 10 ka please reply asap!,exam,False,cleaned;deduped,improved_from_original
+506,school bus driver phone nahi utha raha please reply asap! thank you jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+507,installment me fees de sakte hain kya pls help jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+508,please batao sir/madam transfer certificate submit karna hai,admission,False,augmented_paraphrase,augmented_paraphrase
+509,school fees me discount milega kya sibling ke liye please reply asap!,fees,False,cleaned;deduped,improved_from_original
+510,documents ki list bhej dijiye admission ke liye class 3,admission,False,augmented_paraphrase,augmented_to_balance
+511,sick leave ke liye medical certificate chahiye kya jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+512,route change ki jaankari chahiye transport office se class 2,transport,False,augmented_paraphrase,augmented_to_balance
+513,sick leave ke liye medical certificate chahiye kya please reply asap! jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+514,canteen ka khana kharab tha kal dhanyavaad,complaint,False,cleaned;deduped,improved_from_original
+515,route change ki jaankari chahiye transport office se class 10,transport,False,augmented_paraphrase,augmented_to_balance
+516,bus stop par baccha khada hai bus nahi aayi class 9,transport,False,augmented_paraphrase,augmented_to_balance
+517,attendance galat mark hui hai present tha wo please reply asap!,attendance,False,cleaned;deduped,improved_from_original
+518,sir/madam attendance percentage kitna hai is term,attendance,False,cleaned;deduped,improved_from_original
+519,school bus driver phone nahi utha raha,transport,False,cleaned;deduped,improved_from_original
+520,fees kab jama karni hai last date batao,fees,False,cleaned;deduped,improved_from_original
+521,seat khali ho to admission confirm kijiye class 10,admission,False,augmented_paraphrase,augmented_to_balance
+522,bus route 11 late aa rahi hai roz,transport,False,cleaned;deduped,improved_from_original
+523,please batao bina inform kiye absent mark kar diya please reply asap! pls help,attendance,False,augmented_paraphrase,augmented_paraphrase
+524,please batao installment me fees de sakte hain kya,fees,False,augmented_paraphrase,augmented_paraphrase
+525,lost and found me bag mila kya mera jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+526,please batao my fee receipt is not generated for july dhanyavaad,fees,False,augmented_paraphrase,augmented_paraphrase
+527,please batao homework bahut zyada diya ja raha hai,complaint,False,augmented_paraphrase,augmented_paraphrase
+528,please batao sir/madam staff ka behaviour rude tha office me,complaint,False,augmented_paraphrase,augmented_paraphrase
+529,pickup time change ho gaya kya aaj pls help jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+530,please batao bus route 11 late aa rahi hai roz,transport,False,augmented_paraphrase,augmented_paraphrase
+531,medical leave application class 11 ke liye 🙏,attendance,False,cleaned;deduped,improved_from_original
+532,seat khali ho to admission confirm kijiye class 10,admission,False,augmented_paraphrase,augmented_to_balance
+533,senior bacche chhote baccho ko tang karte hain class 3,complaint,False,augmented_paraphrase,augmented_to_balance
+534,transfer certificate jama kar diya admission ke liye class 12,admission,False,augmented_paraphrase,augmented_to_balance
+535,documents kya kya chahiye admission ke liye,admission,False,cleaned;deduped,improved_from_original
+536,class 9 me seat available hai kya please reply asap!,admission,False,cleaned;deduped,improved_from_original
+537,leave form kahan submit karna hai thank you,attendance,False,cleaned;deduped,improved_from_original
+538,please batao exam timetable kab aayega class 1 ka,exam,False,augmented_paraphrase,augmented_paraphrase
+539,sir/madam fee structure for class 2 please send jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+540,sir/madam van wala aaj aaya hi nahi,transport,False,cleaned;deduped,improved_from_original
+541,route change ki jaankari chahiye transport office se class 6,transport,False,augmented_paraphrase,augmented_to_balance
+542,sir/madam sick leave ke liye medical certificate chahiye kya,attendance,False,cleaned;deduped,improved_from_original
+543,please batao my fee receipt is not generated for october please reply asap!,fees,False,augmented_paraphrase,augmented_paraphrase
+544,gps tracking app me bus nahi dikh rahi jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+545,teacher homework check nahi karte pls help,complaint,False,cleaned;deduped,improved_from_original
+546,staff ka behaviour rude tha office me jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+547,please batao exam timetable kab aayega class 10 ka please reply asap!,exam,False,augmented_paraphrase,augmented_paraphrase
+548,please batao sir/madam bus me seat nahi milti bacche ko,transport,False,augmented_paraphrase,augmented_paraphrase
+549,sir/madam leave form kahan submit karna hai 🙏,attendance,False,cleaned;deduped,improved_from_original
+550,school bus driver phone nahi utha raha 🙏,transport,False,cleaned;deduped,improved_from_original
+551,canteen me safai nahi hai khana kharab milta hai class 2,complaint,False,augmented_paraphrase,augmented_to_balance
+552,admission test kab hoga naye students ka jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+553,report card kab milega parents meeting me please reply asap! dhanyavaad,exam,False,cleaned;deduped,improved_from_original
+554,sir/madam lost and found me bag mila kya mera thank you,complaint,False,cleaned;deduped,improved_from_original
+555,waiting list me naam kab aayega pls help,admission,True,cleaned;deduped;label_audited,improved_from_original
+556,driver sahab tez chalate hain complaint transport me class 11,transport,False,augmented_paraphrase,augmented_to_balance
+557,please batao report card kab milega parents meeting me urgent,exam,False,augmented_paraphrase,augmented_paraphrase
+558,exam timetable kab aayega class 2 ka,exam,False,cleaned;deduped,improved_from_original
+559,please batao sir/madam attendance galat mark hui hai present tha wo,attendance,False,augmented_paraphrase,augmented_paraphrase
+560,medical leave application class 4 ke liye thank you,attendance,False,cleaned;deduped,improved_from_original
+561,installment me fees de sakte hain kya urgent jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+562,please batao admit card download nahi ho raha dhanyavaad,exam,False,augmented_paraphrase,augmented_paraphrase
+563,exam timetable kab aayega class 8 ka jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+564,naya admission lena hai form kahan milega class 5,admission,False,augmented_paraphrase,augmented_to_balance
+565,please batao class 1 me seat available hai kya dhanyavaad,admission,False,augmented_paraphrase,augmented_paraphrase
+566,please batao sir/madam practical exam ki date batao,exam,False,augmented_paraphrase,augmented_paraphrase
+567,senior bacche chhote baccho ko tang karte hain class 7,complaint,False,augmented_paraphrase,augmented_to_balance
+568,please batao bina inform kiye absent mark kar diya,attendance,False,augmented_paraphrase,augmented_paraphrase
+569,please batao result me marks galat aaye hain recheck karo urgent,exam,False,augmented_paraphrase,augmented_paraphrase
+570,bus route 14 late aa rahi hai roz jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+571,please batao sir/madam lost and found me bag mila kya mera thank you,complaint,False,augmented_paraphrase,augmented_paraphrase
+572,staff ka behaviour rude tha office me please reply asap!,complaint,False,cleaned;deduped,improved_from_original
+573,naya admission lena hai form kahan milega class 5,admission,False,augmented_paraphrase,augmented_to_balance
+574,sir/madam attendance percentage kitna hai is term jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+575,naya admission lena hai form kahan milega class 1,admission,False,augmented_paraphrase,augmented_to_balance
+576,please batao bus route 11 late aa rahi hai roz pls help,transport,False,augmented_paraphrase,augmented_paraphrase
+577,van wala aaj aaya hi nahi please reply asap! jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+578,transport fee alag se kyun liya gaya jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+579,class 10 me seat available hai kya please reply asap! jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+580,staff ka behaviour rude tha office me,complaint,False,cleaned;deduped,improved_from_original
+581,my child bus stop change karna hai please reply asap!,transport,False,cleaned;deduped,improved_from_original
+582,documents ki list bhej dijiye admission ke liye class 11,admission,False,augmented_paraphrase,augmented_to_balance
+583,fee structure for class 9 please send please reply asap! pls help jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+584,please batao admit card download nahi ho raha pls help,exam,False,augmented_paraphrase,augmented_paraphrase
+585,please batao school bus driver phone nahi utha raha please reply asap! thank you,transport,False,augmented_paraphrase,augmented_paraphrase
+586,sir/madam mera baccha kal absent tha leave approve karo jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+587,please batao admission form last date kya hai please reply asap!,admission,False,augmented_paraphrase,augmented_paraphrase
+588,exam timetable kab aayega class 1 ka jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+589,please batao half day leave chahiye doctor appointment hai please reply asap! pls help,attendance,False,augmented_paraphrase,augmented_paraphrase
+590,my child bus stop change karna hai please reply asap! jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+591,bus route 5 late aa rahi hai roz jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+592,please batao age criteria for nursery admission,admission,False,augmented_paraphrase,augmented_paraphrase
+593,admission form last date kya hai 🙏,admission,False,cleaned;deduped,improved_from_original
+594,please batao lost and found me bag mila kya mera,complaint,False,augmented_paraphrase,augmented_paraphrase
+595,please batao admission test kab hoga naye students ka,exam,False,augmented_paraphrase,augmented_paraphrase
+596,syllabus for final exam please share jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+597,please batao canteen ka khana kharab tha kal,complaint,False,augmented_paraphrase,augmented_paraphrase
+598,my child missed the test retest hoga kya,exam,False,cleaned;deduped,improved_from_original
+599,please batao result me marks galat aaye hain recheck karo,exam,False,augmented_paraphrase,augmented_paraphrase
+600,half day leave chahiye doctor appointment hai please reply asap! dhanyavaad,attendance,False,cleaned;deduped,improved_from_original
+601,please batao my child missed the test retest hoga kya pls help,exam,False,augmented_paraphrase,augmented_paraphrase
+602,admit card download nahi ho raha thank you,exam,False,cleaned;deduped,improved_from_original
+603,please batao bus route 5 late aa rahi hai roz,transport,False,augmented_paraphrase,augmented_paraphrase
+604,sir/madam exam centre change ho sakta hai kya jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+605,please batao medical leave application class 2 ke liye,attendance,False,augmented_paraphrase,augmented_paraphrase
+606,sir/madam class 8 me seat available hai kya,admission,False,cleaned;deduped,improved_from_original
+607,online admission form submit nahi ho raha jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+608,please batao sir/madam result me marks galat aaye hain recheck karo,exam,False,augmented_paraphrase,augmented_paraphrase
+609,exam centre change ho sakta hai kya jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+610,fees kab jama karni hai last date batao urgent jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+611,medical leave application class 7 ke liye please reply asap! jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+612,sir/madam attendance galat mark hui hai present tha wo,attendance,False,cleaned;deduped,improved_from_original
+613,driver sahab tez chalate hain complaint transport me class 3,transport,False,augmented_paraphrase,augmented_to_balance
+614,senior bacche chhote baccho ko tang karte hain class 11,complaint,False,augmented_paraphrase,augmented_to_balance
+615,sir/madam my fee receipt is not generated for june,fees,False,cleaned;deduped,improved_from_original
+616,half day leave chahiye doctor appointment hai,attendance,False,cleaned;deduped,improved_from_original
+617,sir/madam my fee receipt is not generated for august,fees,False,cleaned;deduped,improved_from_original
+618,please batao late fee charge kitna lagega please reply asap! pls help,fees,False,augmented_paraphrase,augmented_paraphrase
+619,half day leave chahiye doctor appointment hai please reply asap! dhanyavaad jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+620,gps tracking app me bus nahi dikh rahi,transport,False,cleaned;deduped,improved_from_original
+621,please batao bus route 14 late aa rahi hai roz,transport,False,augmented_paraphrase,augmented_paraphrase
+622,route change ki jaankari chahiye transport office se class 2,transport,False,augmented_paraphrase,augmented_to_balance
+623,office staff sunta nahi hai complaint darj kijiye class 12,complaint,False,augmented_paraphrase,augmented_to_balance
+624,i paid tuition fee but portal shows pending,fees,False,cleaned;deduped,improved_from_original
+625,attendance percentage kitna hai is term jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+626,please batao result me marks galat aaye hain recheck karo please reply asap! 🙏,exam,False,augmented_paraphrase,augmented_paraphrase
+627,please batao attendance galat mark hui hai present tha wo pls help,attendance,False,augmented_paraphrase,augmented_paraphrase
+628,online payment failed but money deducted for fees jald reply karo,fees,False,augmented_paraphrase,augmented_paraphrase
+629,half day leave chahiye doctor appointment hai thank you,attendance,False,cleaned;deduped,improved_from_original
+630,sir/madam class 3 me seat available hai kya pls help jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+631,installment me fees de sakte hain kya,fees,False,cleaned;deduped,improved_from_original
+632,my child missed the test retest hoga kya jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+633,result me marks galat aaye hain recheck karo urgent,exam,False,cleaned;deduped,improved_from_original
+634,syllabus for final exam please share urgent,exam,False,cleaned;deduped,improved_from_original
+635,transfer certificate submit karna hai,admission,False,cleaned;deduped,improved_from_original
+636,exam timetable kab aayega class 10 ka,exam,False,cleaned;deduped,improved_from_original
+637,please batao transport fee alag se kyun liya gaya please reply asap!,fees,False,augmented_paraphrase,augmented_paraphrase
+638,please batao bina inform kiye absent mark kar diya please reply asap!,attendance,False,augmented_paraphrase,augmented_paraphrase
+639,my child missed the test retest hoga kya urgent,exam,False,cleaned;deduped,improved_from_original
+640,please batao sir/madam gps tracking app me bus nahi dikh rahi,transport,False,augmented_paraphrase,augmented_paraphrase
+641,documents ki list bhej dijiye admission ke liye class 3,admission,False,augmented_paraphrase,augmented_to_balance
+642,please batao sir/madam result me marks galat aaye hain recheck karo urgent,exam,False,augmented_paraphrase,augmented_paraphrase
+643,route change ki jaankari chahiye transport office se class 6,transport,False,augmented_paraphrase,augmented_to_balance
+644,class 10 me seat available hai kya jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+645,bus route 9 late aa rahi hai roz please reply asap! jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+646,please batao i paid tuition fee but portal shows pending thank you,fees,False,augmented_paraphrase,augmented_paraphrase
+647,naya admission lena hai form kahan milega class 9,admission,False,augmented_paraphrase,augmented_to_balance
+648,please batao van wala aaj aaya hi nahi 🙏,transport,False,augmented_paraphrase,augmented_paraphrase
+649,please batao sir/madam school bus driver phone nahi utha raha,transport,False,augmented_paraphrase,augmented_paraphrase
+650,canteen me safai nahi hai khana kharab milta hai class 10,complaint,False,augmented_paraphrase,augmented_to_balance
+651,sick leave ke liye medical certificate chahiye kya,attendance,False,cleaned;deduped,improved_from_original
+652,please batao admit card download nahi ho raha urgent,exam,False,augmented_paraphrase,augmented_paraphrase
+653,sir/madam bina inform kiye absent mark kar diya jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+654,canteen ka khana kharab tha kal jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+655,sir/madam lost and found me bag mila kya mera thank you jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+656,office staff sunta nahi hai complaint darj kijiye class 4,complaint,False,augmented_paraphrase,augmented_to_balance
+657,sick leave ke liye medical certificate chahiye kya please reply asap!,attendance,False,cleaned;deduped,improved_from_original
+658,sir/madam leave form kahan submit karna hai jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+659,please batao sir/madam exam timetable kab aayega class 6 ka,exam,False,augmented_paraphrase,augmented_paraphrase
+660,please batao sir/madam gps tracking app me bus nahi dikh rahi pls help,transport,False,augmented_paraphrase,augmented_paraphrase
+661,homework bahut zyada diya ja raha hai jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+662,report card kab milega parents meeting me urgent jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+663,transfer certificate jama kar diya admission ke liye class 12,admission,False,augmented_paraphrase,augmented_to_balance
+664,please batao bus route 9 late aa rahi hai roz please reply asap!,transport,False,augmented_paraphrase,augmented_paraphrase
+665,office staff sunta nahi hai complaint darj kijiye class 8,complaint,False,augmented_paraphrase,augmented_to_balance
+666,transfer certificate jama kar diya admission ke liye class 4,admission,False,augmented_paraphrase,augmented_to_balance
+667,senior students bullying kar rahe hain,complaint,False,cleaned;deduped,improved_from_original
+668,please batao fee structure for class 12 please send please reply asap!,fees,False,augmented_paraphrase,augmented_paraphrase
+669,please batao waiting list me naam kab aayega pls help,admission,False,augmented_paraphrase,augmented_paraphrase
+670,bus route 12 late aa rahi hai roz thank you,transport,False,cleaned;deduped,improved_from_original
+671,result me marks galat aaye hain recheck karo urgent jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+672,van wala aaj aaya hi nahi 🙏 jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+673,bina inform kiye absent mark kar diya please reply asap! jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+674,medical leave application class 2 ke liye,attendance,False,cleaned;deduped,improved_from_original
+675,installment me fees de sakte hain kya urgent,fees,False,cleaned;deduped,improved_from_original
+676,van wala aaj aaya hi nahi jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+677,please batao sir/madam leave form kahan submit karna hai,attendance,False,augmented_paraphrase,augmented_paraphrase
+678,sir/madam exam timetable kab aayega class 9 ka dhanyavaad,exam,False,cleaned;deduped,improved_from_original
+679,please batao attendance galat mark hui hai present tha wo dhanyavaad,attendance,False,augmented_paraphrase,augmented_paraphrase
+680,my child bus stop change karna hai jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+681,medical leave application class 5 ke liye,attendance,False,cleaned;deduped,improved_from_original
+682,medical leave application class 7 ke liye please reply asap!,attendance,False,cleaned;deduped,improved_from_original
+683,sir/madam transport fee alag se kyun liya gaya thank you,fees,True,cleaned;deduped;label_audited,improved_from_original
+684,admission form last date kya hai dhanyavaad jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+685,bus route 11 late aa rahi hai roz pls help,transport,False,cleaned;deduped,improved_from_original
+686,sir/madam staff ka behaviour rude tha office me,complaint,False,cleaned;deduped,improved_from_original
+687,please batao practical exam ki date batao please reply asap! 🙏,exam,False,augmented_paraphrase,augmented_paraphrase
+688,bus route 5 late aa rahi hai roz,transport,False,cleaned;deduped,improved_from_original
+689,staff ka behaviour rude tha office me please reply asap! jald reply karo,complaint,False,augmented_paraphrase,augmented_paraphrase
+690,attendance galat mark hui hai present tha wo please reply asap! jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+691,sir/madam syllabus for final exam please share 🙏 jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+692,teacher class me dhyaan nahi dete complaint hai class 1,complaint,False,augmented_paraphrase,augmented_to_balance
+693,please batao homework bahut zyada diya ja raha hai please reply asap! thank you,complaint,False,augmented_paraphrase,augmented_paraphrase
+694,canteen me safai nahi hai khana kharab milta hai class 6,complaint,False,augmented_paraphrase,augmented_to_balance
+695,admission test kab hoga naye students ka please reply asap! jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+696,my child missed the test retest hoga kya urgent jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+697,please batao fees kab jama karni hai last date batao please reply asap!,fees,False,augmented_paraphrase,augmented_paraphrase
+698,please batao admit card download nahi ho raha thank you,exam,False,augmented_paraphrase,augmented_paraphrase
+699,admission form last date kya hai jald reply karo,admission,False,augmented_paraphrase,augmented_paraphrase
+700,lost and found me bag mila kya mera please reply asap!,complaint,False,cleaned;deduped,improved_from_original
+701,mera baccha kal absent tha leave approve karo 🙏 jald reply karo,attendance,False,augmented_paraphrase,augmented_paraphrase
+702,seat khali ho to admission confirm kijiye class 2,admission,False,augmented_paraphrase,augmented_to_balance
+703,please batao syllabus for final exam please share,exam,False,augmented_paraphrase,augmented_paraphrase
+704,please batao sir/madam my fee receipt is not generated for august,fees,False,augmented_paraphrase,augmented_paraphrase
+705,sir/madam result me marks galat aaye hain recheck karo,exam,False,cleaned;deduped,improved_from_original
+706,documents ki list bhej dijiye admission ke liye class 3,admission,False,augmented_paraphrase,augmented_to_balance
+707,sir/madam fee structure for class 2 please send,fees,False,cleaned;deduped,improved_from_original
+708,senior bacche chhote baccho ko tang karte hain class 11,complaint,False,augmented_paraphrase,augmented_to_balance
+709,please batao class 10 me seat available hai kya please reply asap!,admission,False,augmented_paraphrase,augmented_paraphrase
+710,canteen me safai nahi hai khana kharab milta hai class 2,complaint,False,augmented_paraphrase,augmented_to_balance
+711,please batao mera baccha kal absent tha leave approve karo please reply asap!,attendance,False,augmented_paraphrase,augmented_paraphrase
+712,naya admission lena hai form kahan milega class 1,admission,False,augmented_paraphrase,augmented_to_balance
+713,school bus driver phone nahi utha raha 🙏 jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+714,please batao sir/madam bus route 18 late aa rahi hai roz dhanyavaad,transport,False,augmented_paraphrase,augmented_paraphrase
+715,bus route 16 late aa rahi hai roz jald reply karo,transport,False,augmented_paraphrase,augmented_paraphrase
+716,naya admission lena hai form kahan milega class 9,admission,False,augmented_paraphrase,augmented_to_balance
+717,admit card download nahi ho raha urgent jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+718,please batao medical leave application class 12 ke liye,attendance,False,augmented_paraphrase,augmented_paraphrase
+719,sir/madam result me marks galat aaye hain recheck karo urgent jald reply karo,exam,False,augmented_paraphrase,augmented_paraphrase
+720,teacher class me dhyaan nahi dete complaint hai class 5,complaint,False,augmented_paraphrase,augmented_to_balance

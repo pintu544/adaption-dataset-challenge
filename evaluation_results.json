@@ -1,0 +1,141 @@
+{
+  "original": {
+    "rows": 460,
+    "classes": {
+      "transport": 93,
+      "attendance": 86,
+      "admission": 53,
+      "complaint": 39,
+      "fees": 117,
+      "exam": 72
+    },
+    "duplicate_rate": 0.5152,
+    "balance_ratio_max_min": 3.0,
+    "avg_chars": 44.7
+  },
+  "improved": {
+    "rows": 720,
+    "classes": {
+      "fees": 120,
+      "admission": 120,
+      "complaint": 120,
+      "transport": 120,
+      "exam": 120,
+      "attendance": 120
+    },
+    "duplicate_rate": 0.1208,
+    "balance_ratio_max_min": 1.0,
+    "avg_chars": 55.9
+  },
+  "gold_test_rows": 150,
+  "original_classifier": {
+    "model": "TF-IDF(1-2gram)+LogisticRegression",
+    "gold_accuracy": 0.6667,
+    "report": {
+      "admission": {
+        "precision": 0.46153846153846156,
+        "recall": 0.24,
+        "f1-score": 0.3157894736842105,
+        "support": 25.0
+      },
+      "attendance": {
+        "precision": 0.8064516129032258,
+        "recall": 1.0,
+        "f1-score": 0.8928571428571429,
+        "support": 25.0
+      },
+      "complaint": {
+        "precision": 0.6842105263157895,
+        "recall": 0.52,
+        "f1-score": 0.5909090909090909,
+        "support": 25.0
+      },
+      "exam": {
+        "precision": 0.7307692307692307,
+        "recall": 0.76,
+        "f1-score": 0.7450980392156863,
+        "support": 25.0
+      },
+      "fees": {
+        "precision": 0.5,
+        "recall": 0.48,
+        "f1-score": 0.4897959183673469,
+        "support": 25.0
+      },
+      "transport": {
+        "precision": 0.6756756756756757,
+        "recall": 1.0,
+        "f1-score": 0.8064516129032258,
+        "support": 25.0
+      },
+      "accuracy": 0.6666666666666666,
+      "macro avg": {
+        "precision": 0.6431075845337305,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6401502129894506,
+        "support": 150.0
+      },
+      "weighted avg": {
+        "precision": 0.6431075845337304,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6401502129894505,
+        "support": 150.0
+      }
+    }
+  },
+  "improved_classifier": {
+    "model": "TF-IDF(1-2gram)+LogisticRegression",
+    "gold_accuracy": 0.7,
+    "report": {
+      "admission": {
+        "precision": 0.48,
+        "recall": 0.48,
+        "f1-score": 0.48,
+        "support": 25.0
+      },
+      "attendance": {
+        "precision": 0.75,
+        "recall": 0.72,
+        "f1-score": 0.7346938775510204,
+        "support": 25.0
+      },
+      "complaint": {
+        "precision": 0.6578947368421053,
+        "recall": 1.0,
+        "f1-score": 0.7936507936507936,
+        "support": 25.0
+      },
+      "exam": {
+        "precision": 0.7307692307692307,
+        "recall": 0.76,
+        "f1-score": 0.7450980392156863,
+        "support": 25.0
+      },
+      "fees": {
+        "precision": 1.0,
+        "recall": 0.24,
+        "f1-score": 0.3870967741935484,
+        "support": 25.0
+      },
+      "transport": {
+        "precision": 0.8064516129032258,
+        "recall": 1.0,
+        "f1-score": 0.8928571428571429,
+        "support": 25.0
+      },
+      "accuracy": 0.7,
+      "macro avg": {
+        "precision": 0.7375192634190936,
+        "recall": 0.7000000000000001,
+        "f1-score": 0.6722327712446986,
+        "support": 150.0
+      },
+      "weighted avg": {
+        "precision": 0.7375192634190936,
+        "recall": 0.7,
+        "f1-score": 0.6722327712446986,
+        "support": 150.0
+      }
+    }
+  }
+}
