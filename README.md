@@ -44,10 +44,13 @@ not template memorisation.
 
 ## Adaption API
 
-See `adaption_run.json` for the recorded Adaption run (dataset/run IDs and status)
-attempted with the official `adaption` Python SDK against `api.prod.adaptionlabs.ai`,
-uploading `data/original.csv` with column mapping prompt=`text`, completion=`label`.
-The local improvement pipeline above is fully reproducible regardless of that run's outcome.
+Run with the official `adaption` Python SDK against `api.prod.adaptionlabs.ai`:
+uploaded `data/original.csv` (dataset `2182f71c-6b4b-429d-91b6-cd51e3c5dafa`),
+column mapping prompt=`text`, completion=`label`, estimate 5 credits / ~16 min,
+adapt run `dataset-75404944-b124-436b-b8b6-21d90c4e8ef3-1796452494913` — **succeeded**.
+Downloaded output: `data/adaption_adapted.csv` (460 rows, adds `enhanced_prompt` /
+`enhanced_completion` columns). Full record in `adaption_run.json`; reproduce with
+`python3 adaption_run.py` (needs `ADAPTION_API_KEY`).
 
 ## Run it
 

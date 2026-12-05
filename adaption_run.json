@@ -1,0 +1,46 @@
+{
+  "attempted": true,
+  "upload": {
+    "dataset_id": "2182f71c-6b4b-429d-91b6-cd51e3c5dafa",
+    "status": "pending"
+  },
+  "dataset_id": "2182f71c-6b4b-429d-91b6-cd51e3c5dafa",
+  "estimate": {
+    "run_id": null,
+    "dataset_id": null,
+    "estimated_minutes": 16.0,
+    "estimated_credits_consumed": 5.0,
+    "estimate": true,
+    "multimodal_pricing_applied": false,
+    "credit_multiplier": null,
+    "estimatedMinutes": 16,
+    "estimatedCreditsConsumed": 5,
+    "blueprint": null,
+    "multimodalPricingApplied": false
+  },
+  "adapt": {
+    "run_id": "dataset-75404944-b124-436b-b8b6-21d90c4e8ef3-1796452494913",
+    "dataset_id": "75404944-b124-436b-b8b6-21d90c4e8ef3",
+    "estimated_minutes": 16.0,
+    "estimated_credits_consumed": 5.0,
+    "estimate": false,
+    "multimodal_pricing_applied": false,
+    "credit_multiplier": null,
+    "estimatedMinutes": 16,
+    "estimatedCreditsConsumed": 5,
+    "blueprint": null,
+    "multimodalPricingApplied": false
+  },
+  "status": {
+    "dataset_id": "2182f71c-6b4b-429d-91b6-cd51e3c5dafa",
+    "status": "succeeded",
+    "row_count": 460,
+    "progress": {
+      "percent": 100,
+      "processed_rows": 286,
+      "total_rows": 460
+    },
+    "error_data": null
+  },
+  "downloaded_bytes": 662445
+}
